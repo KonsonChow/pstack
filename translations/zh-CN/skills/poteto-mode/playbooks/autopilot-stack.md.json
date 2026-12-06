@@ -12,7 +12,7 @@
     },
     {
       "en": "1. **In place of step 5, stop at verified.** Stop when each PR is verified and green at its current head, then hand the PRs to the operator. After the handoff, nobody pushes without the operator's go. Every loop tick prompt names this file, so each tick sees the no-merge rule.\n2. **Stack a PR only when it builds on another PR.** This is the one exception to step 3. Base the PR on the other PR's branch in place of trunk, per `playbooks/opening-a-pr.md`. In place of step 2's rebase onto trunk, each PR rebases onto its parent PR's branch, and the stack root rebases onto trunk. A new head on the lower PR restacks the PRs above it, and a PR whose `git patch-id` the restack leaves unchanged keeps its verdict.\n\n",
-      "zh": "1. **代替步骤 5，在已验证处停止。** 当每个 PR 已验证且当前头部呈绿色时停止，然后将 PR 交给操作员。交接后，没有操作员的介入，没有人可以推动。每个循环勾选提示都会命名该文件，因此每个勾选都会看到不合并规则。\n2. **仅当 PR 构建在另一个 PR 上时才堆叠 PR。** 这是步骤 3 的一个例外。根据 `playbooks/opening-a-pr.md`，将 PR 基于另一个 PR 的分支来代替主干。代替步骤 2 的变基到主干，每个 PR 变基到其父 PR 的分支，并且堆栈根变基到主干。较低 PR 上的新头会重新堆叠其上方的 PR，并且重新堆叠后 `git patch-id` 保持不变的 PR 保持其结论。"
+      "zh": "1. **用“验证通过即停止”替代第 5 步。** 当每个 PR 在其当前 head 上都已验证且检查通过时停止，然后把这些 PR 交给操作者。交接之后，未经操作者同意，任何人都不得推送。每次循环 tick 的 prompt 都会点名本文件，因此每个 tick 都能看到“不合并”规则。\n2. **只有当一个 PR 建立在另一个 PR 之上时才堆叠。** 这是第 3 步唯一的例外。按 `playbooks/opening-a-pr.md`，以另一个 PR 的分支而不是主干作为该 PR 的基线。第 2 步原本要求 rebase 到主干；这里改为每个 PR rebase 到其父 PR 的分支，栈底的 PR 再 rebase 到主干。下层 PR 出现新 head 时，要重新堆叠其上方的 PR；重新堆叠后 `git patch-id` 不变的 PR 保留原有结论。\n\n"
     },
     {
       "en": "**Reply:** list each PR with its verdict, in place of what merged.\n",

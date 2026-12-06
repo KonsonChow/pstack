@@ -100,7 +100,7 @@
     },
     {
       "en": "Before handing back, spawn a subagent on another vendor's model than the one that did the work. Self-review is not a substitute. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky. Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill.\n\n",
-      "zh": "在交还之前，在另一个供应商的模型上生成一个子代理，而不是完成工作的模型。自我审查不能替代。子代理读取审计跟踪和运行记录，然后标记用户应注意的内容。不是重做工作，而是扫描不理想或有风险的内容。根据 **poteto-mode** 技能的子代理部分，选择每个子代理的作业推理级别。"
+      "zh": "交回结果之前，启动一个 subagent，所用模型要来自与完成工作的模型不同的厂商。自我审查不能替代这一步。该 subagent 读取审计记录和本次运行的 transcript，然后标出用户需要关注的内容。这不是把工作重做一遍，而是扫描不够理想或有风险的地方。按 **poteto-mode** skill 的 Subagents 章节，为每个 subagent 选择适合该任务的推理强度。\n\n"
     },
     {
       "en": "- Decisions logged with weak or absent evidence.\n- Verification steps skipped or claimed without proof in the transcript.\n- Choices that look risky in hindsight (premature, scope-creeping, papering over a symptom).\n- Gaps the user would otherwise miss on a casual skim.\n\n",

@@ -12,11 +12,11 @@
     },
     {
       "en": "Fix the fault, not the place where it surfaced. The root cause is the first place the system did something it should not do, or failed to handle a state it should handle.\n\n",
-      "zh": "修复故障，而不是故障出现的地方。根本原因是系统首先做了不应该做的事情，或者未能处理它应该处理的状态。"
+      "zh": "修复缺陷本身，而不是它暴露出来的地方。根因是系统第一次做了不该做的事，或第一次没能处理本该处理的状态的地方。\n\n"
     },
     {
       "en": "- Reproduce first. Ask \"why\" until the answer is a wrong decision in the code. When stuck, instrument and read the actual state.\n- Ask whether the state that triggered the symptom is legitimate. If it is, handle it where the code broke. If it should never exist, a check there hides the bug, so find what produced it. Guards, retries, swallowed errors, clamped values, and discarded state are the usual ways to hide a bug.\n- Fix the pattern, not the instance. Find every place with the same fault.\n- If the deciding fact took a deep dig, propose the cheap, always-on signal that would have shown it at first look.\n",
-      "zh": "- 首先重现。问“为什么”，直到答案是代码中的错误决定。当卡住时，检测并读取实际状态。\n- 询问触发症状的状态是否合法。如果是，请在代码损坏的地方进行处理。如果它不应该存在，则检查会隐藏该错误，因此请找出产生该错误的原因。保护、重试、吞噬错误、限制值和丢弃状态是隐藏错误的常用方法。\n- 修复模式，而不是实例。找出所有有相同故障的地方。\n- 如果决定性事实需要深入挖掘，请提出乍一看就能显示出来的廉价且始终在线的信号。"
+      "zh": "- 先复现。不断追问“为什么”，直到答案落到代码中的某个错误决策。卡住时，加插桩并读取实际状态。\n- 判断触发症状的状态是否合法。如果合法，就在代码出错的地方处理它。如果这种状态根本不应存在，在那里加检查只会掩盖 bug，所以要找出是什么产生了它。防御性判断、重试、吞掉错误、钳制数值和丢弃状态，都是掩盖 bug 的常见方式。\n- 修复模式，而不是单个实例。找出所有存在同样缺陷的地方。\n- 如果找到决定性事实需要深挖，就提出一个低成本、常驻的信号，让人第一眼就能看到它。\n"
     }
   ]
 }

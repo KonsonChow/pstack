@@ -12,15 +12,15 @@
     },
     {
       "en": "Get the data shape right before writing logic. Define core types early, trace every access pattern, and choose structures that match the dominant paths. DRY the structure, not every line.\n\n",
-      "zh": "在编写逻辑之前先了解数据形状。尽早定义核心类型，跟踪每个访问模式，并选择与主要路径匹配的结构。干燥结构，而不是每一行。"
+      "zh": "写逻辑之前，先把数据结构设计对。尽早定义核心类型，追踪每种访问模式，并选择与主要路径匹配的结构。对结构做 DRY，而不是对每一行代码都做 DRY。\n\n"
     },
     {
       "en": "Before sharing state between actors, ask what happens if another actor modifies it concurrently. If the answer is not \"nothing\", isolate.\n\n",
-      "zh": "在参与者之间共享状态之前，询问如果另一个参与者同时修改它会发生什么。如果答案不是“没有”，请隔离。"
+      "zh": "在多个参与者之间共享状态之前，先问：如果另一个参与者同时修改它，会发生什么？如果答案不是“什么都不会发生”，就隔离。\n\n"
     },
     {
       "en": "Scaffold first. Whatever helps every later phase (CI, tests, shared types) goes first, after removing dead code. Keep commits small and single-purpose.\n",
-      "zh": "先搭脚手架。在删除死代码之后，对每个后续阶段（CI、测试、共享类型）有帮助的东西都会首先进行。保持承诺规模小且目的单一。"
+      "zh": "先搭基础结构。删除死代码之后，最先做对后续每个阶段都有帮助的事（CI、测试、共享类型）。保持 commit 小而单一。\n"
     }
   ]
 }

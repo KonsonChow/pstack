@@ -76,7 +76,7 @@
     },
     {
       "en": "Do a bounded source and history pass before choosing an owner or destination. Trace the path from the reported action to the observed result. Use pstack's `why` skill when the report looks like a regression or touches defensive code.\n\n",
-      "zh": "在选择所有者或目的地之前，先进行有界源和历史传递。跟踪从报告的操作到观察到的结果的路径。当报告看起来像是回归或触及防御代码时，请使用 pstack 的 `why` 技能。"
+      "zh": "在确定负责人或分派去向之前，先在限定范围内排查一遍源码和变更历史。追踪从报告中的操作到观察到的结果之间的路径。当报告看起来像回归问题，或涉及防御性代码时，使用 pstack 的 `why` skill。\n\n"
     },
     {
       "en": "1. Identify the likely code path from the reported action to the observed result.\n2. Check whether the visible symptom belongs to that code path or a dependency below it.\n3. Check recent changes when the report looks like a regression.\n4. Check whether a merged commit or open pull request already addresses the same symptom.\n5. Separate confirmed facts from hypotheses.\n\n",

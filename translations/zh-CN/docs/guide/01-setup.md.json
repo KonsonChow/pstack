@@ -48,11 +48,11 @@
     },
     {
       "en": "The defaults are the same as the `large` budget. Code, prose, and judgment run on Opus 5.5 at `xhigh` reasoning, and the review panels and swarm workers run at `high`. No role runs above `xhigh`. Outside a review panel, Fable 5.2 runs only when you name it for a task or after two Opus 5.5 runs of the same brief fail their check. `medium` lowers each role one level and `small` lowers it two, and both spend fewer tokens.\n\n",
-      "zh": "默认值与 `large` 预算相同。代码、散文和判断在 Opus 5.5 上运行 `xhigh` 推理，审查小组和集群工作人员在 `high` 上运行。没有角色在 `xhigh` 之上运行。在审阅面板之外，Fable 5.2 仅在您为任务命名时或同一概要的两次 Opus 5.5 运行未通过检查后运行。 `medium` 将每个角色降低一级，而 `small` 将其降低两级，并且两者都花费更少的代币。"
+      "zh": "默认配置与 `large` 预算相同：代码、文字写作和评审判断使用推理强度为 `xhigh` 的 Opus 5.5，评审组和 swarm worker 使用 `high`。没有任何角色的推理强度高于 `xhigh`。除评审组外，Fable 5.2 只在你为某项任务点名使用时，或同一份任务说明由 Opus 5.5 执行两次都未通过检查后才会运行。`medium` 把每个角色降低一级，`small` 降低两级，两者都会消耗更少的 token。\n\n"
     },
     {
       "en": "You only override what you care about. A role with no line in the rule keeps the skill's default. To restore a default, delete that role's line. A rerun of `/setup-pstack` keeps any role whose model differs from the default. When a default changes, a rule written before the change still pins the old default until you run `/setup-pstack` again. That run replaces the old defaults it recognizes, tells you which, and keeps your other choices. To drop a pin it does not recognize, delete that role's line or the file first.\n\n",
-      "zh": "你只会忽略你所关心的事情。规则中没有行的角色保留技能的默认值。要恢复默认值，请删除该角色的行。重新运行 `/setup-pstack` 会保留模型与默认模型不同的任何角色。当默认值更改时，更改之前写入的规则仍会固定旧的默认值，直到您再次运行 `/setup-pstack`。该运行会替换它识别的旧默认值，告诉您哪些默认值，并保留您的其他选择。要删除它无法识别的引脚，请先删除该角色的行或文件。"
+      "zh": "只需覆盖你关心的部分。规则中没有对应行的角色沿用 skill 的默认值。要恢复默认值，删除该角色对应的行即可。重新运行 `/setup-pstack` 时，模型与默认值不同的角色都会保留。默认值变更后，变更前写入的规则仍会固定使用旧默认值，直到你再次运行 `/setup-pstack`。这次运行会替换它能识别的旧默认值，告诉你替换了哪些，并保留你的其他选择。若要移除它无法识别的固定配置，请先删除该角色对应的行或整个文件。\n\n"
     },
     {
       "en": "You might be wondering what happens if you use Auto. Set a role to `inherit-parent` or `auto` and pstack omits the subagent `model` field, so the subagent inherits your parent chat model. Both values mean the same thing, and neither is a model slug. For a panel role the value is a list, and one subagent runs per entry, so the list length sets the panel size. Setup also configures `swarm workers`, the default model for every `/swarm` worker unless a race names a model for each arm.\n\n",
@@ -108,7 +108,7 @@
     },
     {
       "en": "Watch the todo list. Its first items are the matched playbook's steps copied in, the Feature playbook for this prompt.\n\n",
-      "zh": "观看待办事项列表。它的第一项是复制到的匹配剧本的步骤，即此提示的功能剧本。"
+      "zh": "留意 todo 列表。最前面的几项是从匹配到的执行规程中复制来的步骤；对这条提示词来说，匹配到的是 Feature 执行规程。\n\n"
     },
     {
       "en": "From here you can type normal follow-ups. To keep `/poteto-mode` on for the whole chat, pick it from the `/` menu with Option+Enter (Mac) or Alt+Enter (Windows) instead of Enter. That makes it a [Custom Mode](https://cursor.com/docs/skills#using-a-skill-as-a-custom-mode), which stays in context on every turn until you exit it. Custom Modes are available in the Agents Window and the CLI. Plain Enter attaches the skill to one message, and it fades as the chat moves on.\n\n",

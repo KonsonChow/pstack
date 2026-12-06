@@ -56,7 +56,7 @@
     },
     {
       "en": "Survey recent agent conversations within that scope for recurring patterns. Run multiple parallel subagents across slices of history (e.g. last 2-4 weeks, split into 3 slices so each has enough material). Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill. Each slice mining subagent reads transcripts from the workspace-scoped path the parent provides, looks for the signals below, and returns a short structured list of patterns it saw with evidence pointers. Default signals worth hunting:\n\n",
-      "zh": "调查该范围内最近的座席对话，以找出重复出现的模式。在历史片段中运行多个并行子代理（例如，过去 2-4 周，分成 3 个片段，以便每个片段都有足够的材料）。根据 **poteto-mode** 技能的子代理部分，选择每个子代理的作业推理级别。每个切片挖掘子代理从父级提供的工作空间范围路径中读取转录本，查找下面的信号，并返回它所看到的带有证据指针的模式的简短结构化列表。值得寻找的默认信号："
+      "zh": "在该范围内调研近期的 agent 对话，找出反复出现的模式。把历史切成几段，并行运行多个 subagent（例如最近 2-4 周，分成 3 段，保证每段都有足够素材）。按 **poteto-mode** skill 的 Subagents 章节，为每个 subagent 选择适合该任务的推理强度。每个负责挖掘某一段的 subagent 从父 agent 提供的、限定在当前工作区的路径中读取 transcript，查找下列信号，并返回一份简短的结构化模式列表，附上指向证据的位置。默认值得寻找的信号：\n\n"
     },
     {
       "en": "- Response preferences (length, tone, format, \"dumb it down\" corrections)\n- Delegation habits (subagents, models, specialized workflows, parallelism)\n- Verification posture (what \"done\" means, unit tests vs live repro, reviewers)\n- Code and prose discipline (style, principles cited, lint/format tools)\n- Process conventions (worktrees, commits, PRs, review/merge tooling)\n- Meta preferences (fixing skills mid-task, proposing new ones)\n\n",

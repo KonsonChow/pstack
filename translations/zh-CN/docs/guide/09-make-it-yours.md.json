@@ -8,7 +8,7 @@
     },
     {
       "en": "poteto-mode is one person's style. The playbooks, routing, and model roles underneath it work just as well with yours. This page covers generating a personal mode, capturing lessons from a session, fixing the repo so agents stop repeating mistakes, pruning agent-facing prose, authoring a focused skill, and testing a skill change before you trust it.\n\n",
-      "zh": "poteto-mode是一个人的风格。它下面的剧本、路由和模型角色与您的角色一样好用。本页介绍了生成个人模式、从会话中获取经验教训、修复存储库以便代理不再重复错误、修剪面向代理的散文、创作重点技能以及在您信任技能更改之前对其进行测试。"
+      "zh": "poteto-mode 体现的是一个人的风格。它底层的执行规程、路由和模型角色，换成你的风格同样适用。本页介绍如何生成个人工作模式、从一次会话中提炼经验、修复仓库让 agent 不再重复犯错、精简面向 agent 的文字、编写职责集中的 skill，以及在信任某个 skill 改动之前先测试它。\n\n"
     },
     {
       "en": "Start smaller than you think. You don't need many skills on day one, or even this whole plugin. Prompt plainly, watch where agents fail, and add a skill or a check when the same failure shows up twice.\n\n",
@@ -52,7 +52,7 @@
     },
     {
       "en": "[`/reflect`](../../skills/reflect/SKILL.md) reads the transcript, keeps only lessons that would change a future agent's work, and sorts the proposals into `Accepted`, `Rejected`, and `Backlog`. It waits for your approval before any skill changes. Approve a proposal only if it would change a future decision. One weird session is an anecdote, not a rule.\n\n",
-      "zh": "[`/reflect`](../../skills/reflect/SKILL.md) 读取记录，仅保留会改变未来代理工作的课程，并将提案分类为 `Accepted`、`Rejected` 和 `Backlog`。在任何技能更改之前，它都会等待您的批准。仅当提案会改变未来的决定时才批准该提案。一次奇怪的会议只是一件轶事，而不是一条规则。"
+      "zh": "[`/reflect`](../../skills/reflect/SKILL.md) 读取 transcript，只保留会改变未来 agent 工作方式的经验，并把提议分为 `Accepted`、`Rejected` 和 `Backlog`。修改任何 skill 之前，它都会等待你批准。只有当提议会改变未来的某个决策时才批准。一次反常的会话只是个例，不足以成为规则。\n\n"
     },
     {
       "en": "## Fix the environment with `/correct`\n\n",
@@ -84,7 +84,7 @@
     },
     {
       "en": "## Prune agent-facing prose with `/no-prose`\n\n",
-      "zh": "## 使用 `/no-prose` 修剪面向代理的散文"
+      "zh": "## 用 `/no-prose` 精简面向 agent 的文字\n\n"
     },
     {
       "en": "```text\n/no-prose\n```\n\n",
@@ -92,11 +92,11 @@
     },
     {
       "en": "[`/no-prose`](../../skills/no-prose/SKILL.md) audits unstructured agent-facing markdown in scope (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/**`, `.cursor/skills/**`, and architecture docs), encodes mechanically enforceable claims as code, types, lints, or tests, and deletes claims that code or existing checks already enforce. If prose survives, it runs a 3-arm blinded ablation following the [Eval playbook](../../skills/poteto-mode/playbooks/eval.md) and deletes any text that misses the pre-registered prune bar.\n\n",
-      "zh": "[`/no-prose`](../../skills/no-prose/SKILL.md) 审核范围内非结构化的面向代理的降价（`AGENTS.md`、`CLAUDE.md`、`.cursor/rules/**`、`.cursor/skills/**` 和架构文档），将可机械执行的声明编码为代码、类型、lint 或测试，并删除声明该代码或现有检查已经强制执行。如果散文幸存下来，它会按照 [Eval playbook](../../skills/poteto-mode/playbooks/eval.md) 运行 3 臂盲消融，并删除任何错过预先注册修剪栏的文本。"
+      "zh": "[`/no-prose`](../../skills/no-prose/SKILL.md) 审查范围内面向 agent 的非结构化 Markdown（`AGENTS.md`、`CLAUDE.md`、`.cursor/rules/**`、`.cursor/skills/**` 及架构文档），把可以机械执行的约定编码为代码、类型、lint 或测试，并删除代码或现有检查已经保证的约定。如果仍有文字留下，它会按照 [Eval 执行规程](../../skills/poteto-mode/playbooks/eval.md) 运行三组对照的盲测消融（3-arm blinded ablation），删除未达到预先登记的删减标准的文字。\n\n"
     },
     {
       "en": "`/correct` and `/no-prose` split the work. `/correct` starts from recurring agent mistakes and encodes fixes. `/no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails blinded ablation.\n\n",
-      "zh": "`/correct` 和 `/no-prose` 分担工作。 `/correct` 从重复出现的代理错误开始并编码修复。 `/no-prose` 自上而下地审核现有文档、规则和技能，并删除未通过盲法消融的散文。"
+      "zh": "`/correct` 和 `/no-prose` 各有分工。`/correct` 从反复出现的 agent 错误出发，把修复编码进仓库。`/no-prose` 自上而下审查现有文档、规则和 skill，删除未通过盲测消融的文字。\n\n"
     },
     {
       "en": "## Author a focused skill\n\n",
