@@ -1,6 +1,6 @@
 {
   "source": "skills/benchmark-checklist/SKILL.md",
-  "sha256": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0",
+  "sha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
   "blocks": [
     {
       "en": "---\nname: benchmark-checklist\ndescription: \"Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured.\"\ndisable-model-invocation: true\n---\n\n",
@@ -39,8 +39,8 @@
       "zh": "## 汇报\n\n"
     },
     {
-      "en": "- Lead with the verdict: faster, slower, no measurable difference, or inconclusive.\n- Give the number with its unit, the run count, the range, and the limiter. For example, \"p50 41 ms → 33 ms, median of 7 runs per side, range 32 to 35 ms after, bound by JSON parsing on one core.\"\n- Call the verdict inconclusive when you claim a difference but cannot name the limiter, when a side ran untuned, or when you could not check questions 4 and 7. Name the gap.\n- Keep a PR body to one primary number, per the **Opening a PR** playbook. Put the runs, range, and limiter evidence in a linked artifact or notes file.\n\n",
-      "zh": "- 结论先行：更快、更慢、未测得差异，或尚无定论。\n- 给出附带单位的具体数字、运行次数、波动范围和限制因素。例如：“p50 41 ms → 33 ms，每方 7 次运行的中位数，优化后范围 32 至 35 ms，受单核上的 JSON 解析限制。”\n- 若声称存在差异却无法指明限制因素、某一方未调优、或无法验证问题 4 和 7 时，将结论判定为尚无定论，并指出未明确的缺口。\n- 按照 **Opening a PR** 执行规程的规范，PR 正文中只保留一个主要数字。将多次运行详情、波动范围及限制因素证据放置在链接的产物或说明文件中。\n\n"
+      "en": "- Lead with the verdict: faster, slower, no measurable difference, or inconclusive.\n- Give the number with its unit, the run count, the range, and the limiter. For example, \"p50 41 ms → 33 ms, median of 7 runs per side, range 32 to 35 ms after, bound by JSON parsing on one core.\"\n- Call the verdict inconclusive when you claim a difference but cannot name the limiter, when a side ran untuned, or when you could not check questions 4 and 7. Name the gap.\n- Keep a PR body to one primary number. Put the runs, range, and limiter evidence in a linked artifact or notes file.\n\n",
+      "zh": "- 给出结论：更快、更慢、没有可测量的差异或不确定。\n- 给出数字及其单位、运行计数、范围和限制器。例如，“p50 41 ms → 33 ms，每侧运行 7 次的中位数，之后范围为 32 到 35 ms，由一个核心上的 JSON 解析绑定。”\n- 当您声称存在差异但无法说出限制因素时，当一方跑动未调整时，或者当您无法检查问题 4 和 7 时，称结论为不确定。指出差距。\n- 将 PR 机构保留为一个主要数字。将运行、范围和限制器证据放入链接的产物或注释文件中。"
     },
     {
       "en": "## Other perf material\n\n",

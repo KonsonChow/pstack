@@ -1,6 +1,6 @@
 {
   "source": "skills/principle-sequence-verifiable-units/SKILL.md",
-  "sha256": "2ccbbacc56ace5afdfb8670cef19d7bd009fb2a0033b9a741cbdf2b6baf72187",
+  "sha256": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1",
   "blocks": [
     {
       "en": "---\nname: principle-sequence-verifiable-units\ndescription: \"Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs. Break work into small units that each end in a verifiable state, check each before the next, and order delivery so the sequence proves itself to a reviewer.\"\ndisable-model-invocation: true\n---\n\n",
@@ -11,24 +11,16 @@
       "zh": "# 将工作拆成可验证单元并排序\n\n"
     },
     {
-      "en": "Order work as a sequence of small units, each ending in a state you can check, and don't advance until the current one is green.\n\n",
-      "zh": "按一系列小单元组织工作，每个结束于可检查状态；当前单元通过前，不进入下一个。\n\n"
+      "en": "Order work as small units that each end in a state you can check, and do not advance until the current one is green.\n\n",
+      "zh": "将工作作为小单元进行排序，每个单元都处于您可以检查的状态，并且在当前状态变为绿色之前不会前进。"
     },
     {
-      "en": "**Why:** A break caught at the unit that caused it is cheap to localize. A break caught after a batch is buried, and you have already built further on a broken base. Sequencing those same units into a delivery a reviewer can replay turns \"trust me\" into \"watch it go red, then green.\"\n\n",
-      "zh": "**原因：** 在导致问题的单元就发现失败，定位很便宜；整批之后才发现，原因已埋深，还已在坏基线上继续构建。把这些单元安排成评审者可重放的交付顺序，就能把“相信我”变成“看它先失败，再通过”。\n\n"
+      "en": "In a sweep, migration, or run of similar edits, each unit is a bracket: known-good state, one change, run the check, proceed. Run the per-unit check even when a tool does the edits.\n\n",
+      "zh": "在扫描、迁移或类似编辑的运行中，每个单元都是一个括号：已知良好状态、一项更改、运行检查、继续。即使工具进行编辑，也运行每单元检查。"
     },
     {
-      "en": "**Execution.** In a sweep, migration, or any run of similar edits, verify each change before starting the next. Each unit is a before/after bracket: known-good state, one change, run the check, then proceed. Rebase onto clean trunk first so every check measures against the real baseline. When a lever does the edits, the per-unit check is nearly free. Run it anyway.\n\n",
-      "zh": "**执行。** 批量修改、迁移或一连串类似编辑，都先验证当前改动再开始下一个。每个单元形成前后对照：已知正常状态、一个改动、运行检查、再继续。先 rebase 到干净 trunk，确保每项检查对照真实基线。由工具做编辑时，逐单元检查几乎无成本，仍必须运行。\n\n"
-    },
-    {
-      "en": "**Delivery.** Stack commits and PRs in the order that proves the work. The canonical shape is the failing test first, then the fix on top. Other story orders are a subtraction before the reshape, a baseline capture before the treatment, the scaffold before the feature. Each commit lands on its own and the sequence reads as an argument.\n\n",
-      "zh": "**交付。** 按能证明工作的顺序堆叠提交和 PR。典型形态是先失败测试，再在上面放修复。其他顺序包括先减法再重塑、先采集基准再施加改动、先基础结构再功能。每个提交可独立合入，序列整体像一段论证。\n\n"
-    },
-    {
-      "en": "The sequencing complement to the **prove-it-works** principle skill, which keeps each check real, and the **build-the-lever** principle skill, which makes the per-unit check cheap.\n",
-      "zh": "这是 **prove-it-works** 原则 skill 与 **build-the-lever** 原则 skill 在顺序上的补充：前者让检查真实，后者让逐单元检查成本低。\n\n"
+      "en": "Deliver in the order that proves the work: the failing test first, then the fix. The subtraction before the reshape. The baseline before the treatment. Each commit lands on its own.\n",
+      "zh": "按照证明工作的顺序交付：首先是失败的测试，然后是修复。重塑之前的减法。治疗前的基线。每个提交都是独立的。"
     }
   ]
 }

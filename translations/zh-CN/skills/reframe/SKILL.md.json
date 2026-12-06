@@ -1,0 +1,26 @@
+{
+  "source": "skills/reframe/SKILL.md",
+  "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+  "blocks": [
+    {
+      "en": "---\nname: reframe\ndescription: \"Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.\"\ndisable-model-invocation: true\n---\n\n",
+      "zh": "---\nname: reframe\ndescription: \"教操作员正在构建的专家词汇，从解决相同问题的邻近领域借用词汇，然后用它们重写它们的描述。用于 /reframe。\"\ndisable-model-invocation: true\n---\n\n"
+    },
+    {
+      "en": "Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.\n\n",
+      "zh": "教操作员使用专业术语来描述他们正在构建的东西。从他们自己的文件、代码和描述开始，而不是总结。"
+    },
+    {
+      "en": "If their description could name more than one problem, first list the two or three problems it could be, each with the one term that names it and the sign that would tell it apart from the others. Then teach the words for the most likely one and say why you picked it.\n\n",
+      "zh": "如果他们的描述可以命名多个问题，请首先列出可能存在的两到三个问题，每个问题都有一个术语来命名它，以及将其与其他问题区分开来的符号。然后教最有可能的单词并说出你选择它的原因。"
+    },
+    {
+      "en": "1. Give 8 to 12 terms, ranked by how much each would change what gets built. For each, give the word and its meaning in one plain sentence, the part of their description it names, one real project, paper or system that uses it that way, with a link, and what it lets them ask an agent for.\n2. Pick 2 or 3 neighboring fields that solved the same shape of problem under other names. For each, say what carries over, where the analogy breaks, and which terms come back.\n3. Name what they didn't mention but should care about.\n4. Rewrite their description with the new words.\n\n",
+      "zh": "1. 给出 8 到 12 个术语，按照每个术语对所构建内容的改变程度进行排名。对于每一个，用一个简单的句子给出这个词及其含义，它命名的描述部分，一个以这种方式使用它的真实项目，论文或系统，带有链接，以及它可以让他们向代理询问什么。\n2. 选择 2 或 3 个以其他名称解决相同问题的相邻领域。对于每一个，请说出哪些内容延续下来，类比在哪里失效，以及哪些术语又出现了。\n3. 说出他们没有提到但应该关心的事情。\n4. 用新词重写他们的描述。"
+    },
+    {
+      "en": "Open every link and confirm it uses the term that way. Cut any citation you can't confirm. No padding.\n",
+      "zh": "打开每个链接并确认它以这种方式使用该术语。删除任何您无法确认的引文。无填充。"
+    }
+  ]
+}

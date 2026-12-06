@@ -7,7 +7,7 @@ notes in ``docs/bilingual`` are published separately and excluded from the
 translation coverage count. Website maintenance files use reStructuredText so
 they do not enter the Markdown translation inventory.
 Dependency files under ``node_modules`` and generated statechart test reports
-under ``skills/statechart/scripts/test/corpus`` are excluded from that inventory.
+under ``skills/statechart/scripts/test/corpus`` and ``skills/statechart/scripts/test/lean-corpus`` are excluded from that inventory.
 
 Build and preview
 -----------------

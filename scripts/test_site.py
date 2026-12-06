@@ -30,14 +30,14 @@ class PublishingTests(unittest.TestCase):
             'skills/architect/SKILL.md': '/skills/architect/',
             'skills/principle-model-the-domain/SKILL.md': '/principles/model-the-domain/',
             'skills/poteto-mode/playbooks/feature.md': '/playbooks/feature/',
-            'skills/architect/references/rationale-template.md': '/skills/architect/references/rationale-template/',
+            'skills/statechart/references/render.md': '/skills/statechart/references/render/',
             'automations/benny/README.md': '/automations/benny/',
         }
         actual = {item['source']: item['route'] for item in manifest['documents']}
         for source, route in expected.items():
             self.assertEqual(actual[source], route)
             self.assertTrue((self.output / route.lstrip('/') / 'index.html').is_file())
-        self.assertEqual(manifest['source_defects'], [{'source': 'skills/why/references/synthesizer-prompt.md', 'target': 'url', 'reason': 'missing source target'}])
+        self.assertEqual(manifest['source_defects'], [])
 
     def test_heading_suffixes_are_unique(self):
         tokens = site.MD.parse('# A\n\n## A\n\n## A-1\n\n## A\n')

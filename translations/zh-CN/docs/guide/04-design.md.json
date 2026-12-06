@@ -1,6 +1,6 @@
 {
   "source": "docs/guide/04-design.md",
-  "sha256": "2421f2793303a2cb02aabac5ecdc4bfafb5e68024a28123f4f134cc7df4a5211",
+  "sha256": "e41952810df24c07a21ad10ebc2674a3350a03d4961a273fb6f681de87150a13",
   "blocks": [
     {
       "en": "# Design before you write code\n\n",
@@ -27,20 +27,12 @@
       "zh": "```text\n/architect 写代码之前先设计导入流水线。我最关心调用方怎么使用它。\n```"
     },
     {
-      "en": "[`/architect`](../../skills/architect/SKILL.md) grounds itself first, running `/how` over the code the design touches and `/why` when it moves ownership or layers. Then it runs `/arena` to produce competing design sketches, with the caller's usage written first in each, followed by types, signatures, and a module map.\n\n",
-      "zh": "[`/architect`](../../skills/architect/SKILL.md) 首先了解现有系统，对设计涉及的代码运行 `/how`；如果改动涉及职责归属或分层，还会运行 `/why`。然后用 `/arena` 产出相互竞争的设计草案。每个草案都先写调用方的使用方式，再给出类型、函数签名和模块关系图。"
+      "en": "[`/architect`](../../skills/architect/SKILL.md) traces every system the change touches first. Then it sketches two different shapes, each with types, signatures, and module boundaries, and picks the one where each piece of state has one owner, each task has one way to do it, and callers need to know least. For a large or contested design, it runs `/arena` instead of sketching alone. If you want to see the design before any code, say so in the prompt.\n\n",
+      "zh": "[`/architect`](../../skills/architect/SKILL.md) 跟踪更改首先触及的每个系统。然后，它勾勒出两种不同的形状，每种形状都有类型、签名和模块边界，并选择其中每个状态都有一个所有者、每个任务都有一种方法来完成、并且调用者需要了解最少的形状。对于大型或有争议的设计，它运行 `/arena` 而不是单独绘制草图。如果您想在任何代码之前查看设计，请在提示中说明。"
     },
     {
-      "en": "By default it proceeds straight from the synthesized design into implementation. If you want to see the design first, say so:\n\n",
-      "zh": "默认情况下，综合出设计后，它会直接进入实现。如果你想先查看设计，请明确说明："
-    },
-    {
-      "en": "```text\n/architect with checkpoint. stop and show me before implementing.\n```\n\n",
-      "zh": "```text\n/architect 设置检查点。开始实现前停下来，把设计给我看。\n```"
-    },
-    {
-      "en": "The design isn't sacred once code starts. If implementation shows the same workaround in unrelated places, or types that only compile with `any` or forced casts, `/architect` treats that as proof the design is wrong. It scraps the sketch and starts over instead of patching around it.\n\n",
-      "zh": "开始编码后，设计也可以推翻。如果实现中在互不相关的位置反复出现同一种变通做法，或类型只能靠 `any` 或强制类型转换才能编译，`/architect` 会将其视为设计错误的证据。它会丢弃草图重新设计，而不是在原设计周围打补丁。\n\n"
+      "en": "The design isn't sacred once code starts. If the same workaround keeps coming back, `/architect` redesigns instead of patching around it.\n\n",
+      "zh": "一旦代码开始，设计就不再神圣。如果相同的解决方法不断出现，`/architect` 会重新设计而不是修补它。"
     },
     {
       "en": "## Fan out attempts with `/arena`\n\n",
@@ -51,8 +43,8 @@
       "zh": "```text\n/arena 把我的提示词原样交给各个候选。我想把它们的方案与你的方案对比。\n```"
     },
     {
-      "en": "[`/arena`](../../skills/arena/SKILL.md) is the general tool underneath. N subagents attempt the same design or code brief in parallel, each writing to its own worktree or directory. A read-only judge from a different model family scores every candidate against a rubric. When no model from another family can run, the coordinator skips the judge and picks the base itself. The coordinator reads each candidate end to end, picks a base, grafts in the best ideas from the losers, and verifies the result.\n\n",
-      "zh": "[`/arena`](../../skills/arena/SKILL.md) 是底层通用工具。N 个子代理依据同一简报各自尝试，由不同模型家族的交叉评审者评分。协调者选择基础方案，再把其他方案的优点合入。如果没有其他家族的模型可运行，跳过评审者，由协调者自行选择。\n\n"
+      "en": "[`/arena`](../../skills/arena/SKILL.md) is the general tool underneath. N subagents attempt the same design or code brief in parallel, each writing to its own worktree or directory. A read-only judge from a different model vendor scores every candidate against a rubric. When no model from another vendor can run, the coordinator skips the judge and picks the base itself. The coordinator reads each candidate end to end, picks a base, grafts in the best ideas from the losers, and verifies the result.\n\n",
+      "zh": "[`/arena`](../../skills/arena/SKILL.md)是下面的通用工具。 N 个子代理并行尝试相同的设计或代码概要，每个子代理写入自己的工作树或目录。来自不同模型供应商的只读评委根据评分标准对每个候选人进行评分。当其他供应商的模型无法运行时，协调员会跳过判断并自行选择基地。协调员从头到尾地阅读每个候选人，选择一个基础，从失败者那里移植最好的想法，并验证结果。"
     },
     {
       "en": "```mermaid\nflowchart LR\n    A[One task] --> B[Configured panel]\n    B --> C[Candidate 1]\n    B --> D[Candidate 2]\n    B --> E[Candidate N]\n    C --> F[Cross-judge]\n    D --> F\n    E --> F\n    F --> G[Pick a base]\n    G --> H[Graft the best parts]\n    H --> I[Verify]\n```\n\n",
@@ -155,8 +147,8 @@
       "zh": "```text\n/poteto-mode 将这个设计转为计划。拆成小而可验证的 PR，每个都有自己的验证步骤。\n```\n\n"
     },
     {
-      "en": "The [Multi-phase plan playbook](../../skills/poteto-mode/playbooks/multi-phase-plan.md) settles any remaining open questions by prototype, then writes one section per PR, each ending in proof that the change works. A passing test suite alone doesn't count as that proof. The plan is the deliverable. The playbook doesn't implement it, and it names which execution playbook should run it next.\n\n",
-      "zh": "[多阶段规划执行规程](../../skills/poteto-mode/playbooks/multi-phase-plan.md) 通过原型解决剩余未决问题，再为每个 PR 编写一个章节，每章都以证明改动有效的证据结尾。仅仅测试套件通过不算这种证据。计划就是交付产物。该执行规程不实施计划，并会说明下一步应使用哪项执行规程。\n\n"
+      "en": "The [Multi-phase plan playbook](../../skills/poteto-mode/playbooks/multi-phase-plan.md) settles any remaining open questions by prototype, then writes one section per PR, each ending in proof that the change works. A passing test suite alone doesn't count as that proof. The plan is the deliverable. The playbook doesn't implement it, and execution starts only when you say go.\n\n",
+      "zh": "[多阶段计划手册](../../skills/poteto-mode/playbooks/multi-phase-plan.md) 通过原型解决所有剩余的未决问题，然后为每个 PR 编写一个部分，每个部分都以证明更改有效的证据结尾。仅通过测试套件并不能算作证明。计划就是可交付成果。剧本没有实现它，只有当你说开始时才会开始执行。"
     },
     {
       "en": "For a migration, state the bar in the prompt:\n\n",
@@ -179,8 +171,8 @@
       "zh": "你可能想问，每项改动都需要这些步骤吗？不需要。多数改动都用不上。大致可以这样判断："
     },
     {
-      "en": "- A small, finished change you're unsure about needs `/interrogate` alone.\n- A change that crosses function boundaries or moves ownership earns `/architect`, which brings `/arena` with it.\n- A standalone decision where independent attempts would help, like naming, formats, or an algorithm, is `/arena` directly.\n- A coverage matrix, set of parallel checks, or race with declared arms is `/swarm`.\n- An open question you could answer by running something, like a layout, a timing, or an approach, gets a prototype, not a debate.\n- A contested design that's expensive to reverse gets `/architect`, then `/interrogate` before shipping.\n- Work that spans several PRs gets a plan, written after the design settles.\n\n",
-      "zh": "- 对已经完成的小改动拿不准，只需 `/interrogate`。\n- 改动跨越函数边界或转移职责归属时，使用 `/architect`，它会带上 `/arena`。\n- 独立尝试有帮助的单项决策，如命名、格式或算法，直接用 `/arena`。\n- 覆盖矩阵、并行检查集合或明确指定参赛方案的竞赛，用 `/swarm`。\n- 能通过运行产物回答的未决问题，如布局、耗时或实现方法，用原型解决。\n- 存在争议且难以撤回的设计，先用 `/architect`，交付前再用 `/interrogate`。\n- 跨多个 PR 的工作，在设计确定后编写计划。\n\n"
+      "en": "- A small, finished change you're unsure about needs `/interrogate` alone.\n- A change that crosses function boundaries or moves ownership earns `/architect`, which brings `/arena` with it when the design is large or contested.\n- A standalone decision where independent attempts would help, like naming, formats, or an algorithm, is `/arena` directly.\n- A coverage matrix, set of parallel checks, or race with declared arms is `/swarm`.\n- An open question you could answer by running something, like a layout, a timing, or an approach, gets a prototype, not a debate.\n- A contested design that's expensive to reverse gets `/architect`, then `/interrogate` before shipping.\n- Work that spans several PRs gets a plan, written after the design settles.\n\n",
+      "zh": "- 一个您不确定是否需要 `/interrogate` 的小型已完成更改。\n- 跨越功能边界或移动所有权的变更可以获得 `/architect`，当设计规模较大或有争议时，这会带来 `/arena`。\n- 独立尝试会有所帮助的独立决策（如命名、格式或算法）直接是 `/arena`。\n- 覆盖矩阵、一组并行检查或已声明武器的竞赛是 `/swarm`。\n- 一个开放的问题，你可以通过运行一些东西来回答，比如布局、时间安排或方法，得到一个原型，而不是一场辩论。\n- 一个有争议的设计，如果反转的成本很高，则在发货前获得 `/architect`，然后是 `/interrogate`。\n- 跨越多个 PR 的工作会得到一个计划，在设计确定后编写。"
     },
     {
       "en": "`/poteto-mode` already applies this ladder. Boundary-crossing work triggers `/architect` on its own, so you reach for these directly mainly when you want more or less scrutiny than the default.\n\n",

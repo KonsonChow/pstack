@@ -1,6 +1,6 @@
 {
   "source": "docs/guide/05-build-and-clean.md",
-  "sha256": "1284e80595ae4f214dfa7c5c5f7758ff90a47b3273aa7b8142e51e574f5c5290",
+  "sha256": "4a0538dc0e52632a8871be9957e8177adaca6f5fa254f0bbb31d30b921d0cd1c",
   "blocks": [
     {
       "en": "# Build the change and clean the diff\n\n",
@@ -95,8 +95,8 @@
       "zh": "## 提交前先整理"
     },
     {
-      "en": "The [Opening a PR playbook](../../skills/poteto-mode/playbooks/opening-a-pr.md) runs `/deslop` on the diff before each commit and applies [`/unslop`](../../skills/unslop/SKILL.md) to the PR description and commit bodies. `/deslop` ships in the `cursor-team-kit` plugin, not in pstack. If you don't have it, ask for the same outcome in plain words: remove narrating comments, unsupported guards, dead compatibility paths, and unrelated edits.\n\n",
-      "zh": "[Opening a PR 执行规程](../../skills/poteto-mode/playbooks/opening-a-pr.md) 会在每次提交前对 diff 运行 `/deslop`，并用 [`/unslop`](../../skills/unslop/SKILL.md) 整理 PR 描述和 commit 正文。`/deslop` 属于 `cursor-team-kit` 插件，不包含在 pstack 中。如果没有安装，可以用普通语言要求相同的结果：删除复述代码的注释、没有依据的防御性检查、已无用途的兼容逻辑，以及无关改动。"
+      "en": "The [Opening a PR playbook](../../skills/poteto-mode/playbooks/opening-a-pr.md) runs `/deslop` on the diff before each commit, and poteto-mode applies [`/unslop`](../../skills/unslop/SKILL.md) to the PR description and commit bodies. `/deslop` ships in the `cursor-team-kit` plugin, not in pstack. If you don't have it, ask for the same outcome in plain words: remove narrating comments, unsupported guards, dead compatibility paths, and unrelated edits.\n\n",
+      "zh": "[打开 PR 剧本](../../skills/poteto-mode/playbooks/opening-a-pr.md) 在每次提交之前在 diff 上运行 `/deslop`，并且 poteto-mode 将 [`/unslop`](../../skills/unslop/SKILL.md) 应用于 PR 描述和提交正文。 `/deslop` 在 `cursor-team-kit` 插件中提供，而不是在 pstack 中提供。如果您没有，请用简单的语言要求相同的结果：删除叙述性注释、不受支持的防护、无效的兼容性路径和不相关的编辑。"
     },
     {
       "en": "For prose, `/unslop` takes a target and any extra rules you have:\n\n",

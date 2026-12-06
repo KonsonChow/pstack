@@ -1,0 +1,66 @@
+{
+  "source": "skills/no-prose/SKILL.md",
+  "sha256": "893f59490c657965369a6ac22eaf85d2efbaf9e27440396bbca3552291ee052a",
+  "blocks": [
+    {
+      "en": "---\nname: no-prose\ndescription: \"Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.\"\ndisable-model-invocation: true\n---\n\n",
+      "zh": "---\nname: no-prose\ndescription: \"审核面向代理的非结构化散文，用代码、类型、lint 和测试替换可执行规则，并通过盲目消融来修剪剩余文本。用于 /no-prose。\"\ndisable-model-invocation: true\n---\n\n"
+    },
+    {
+      "en": "# No prose\n\n",
+      "zh": "# 没有散文"
+    },
+    {
+      "en": "Audit unstructured agent-facing text in scope, replace enforceable rules with executable code, types, lints, or tests, and keep only prose that proves its value under blinded ablation.\n\n",
+      "zh": "在范围内审核面向代理的非结构化文本，用可执行代码、类型、lint 或测试替换可执行规则，并仅保留在盲目消融下证明其价值的散文。"
+    },
+    {
+      "en": "Scope defaults to the repository root, or to the directories and files the caller names.\n\n",
+      "zh": "范围默认为存储库根目录或调用者名称的目录和文件。"
+    },
+    {
+      "en": "## 1. Inventory and classify\n\n",
+      "zh": "## 1. 盘点并分类"
+    },
+    {
+      "en": "List every unstructured agent-facing file in scope, including `AGENTS.md`, `CLAUDE.md`, your harness's rules and skills folders (`.cursor/rules/**` and `.cursor/skills/**` in Cursor, `.claude/rules/**` and `.claude/skills/**` in Claude Code, `.agents/skills/**` in Codex, OpenCode, and others), and architecture or spec docs. For multi-file audits, record each file's byte size and total bytes before and after edits. Classify each individual claim, not just whole files, into restates code or types, mechanically enforceable, or irreducible judgment call.\n\n",
+      "zh": "列出范围内的每个非结构化面向 agent的文件，包括 `AGENTS.md`、`CLAUDE.md`、运行环境的规则和技能文件夹（Cursor 中的 `.cursor/rules/**` 和 `.cursor/skills/**`、`.claude/rules/**` 中的 `.claude/skills/**` Claude Code、Codex、OpenCode 等中的 `.agents/skills/**`）以及架构或规范文档。对于多文件审核，记录编辑前后每个文件的字节大小和总字节数。将每个单独的声明（而不仅仅是整个文件）分类为重述代码或类型、机械可执行的或不可简化的判断调用。"
+    },
+    {
+      "en": "## 2. Enforce first and delete dead prose\n\n",
+      "zh": "## 2. 强制执行第一，删除死文"
+    },
+    {
+      "en": "Apply the **principle-encode-lessons-in-structure** skill before ablating any prose.\n\n",
+      "zh": "在消融任何散文之前应用 **principle-encode-lessons-in-structure** 技巧。"
+    },
+    {
+      "en": "1. Delete claims that restate code, types, package scripts, or rules an existing linter or compiler check already enforces.\n2. Convert remaining mechanically enforceable claims in scope into types, typed APIs, lints whose error messages name the replacement, or tests. Verify each new check fails on a real violation, then delete the replaced prose completely. Never leave duplicate prose beside the check.\n3. Never delete an operational, runtime, or security rule based on a speculative sketch for code you did not inspect or edit. Keep operational, risk, and policy guardrails until real enforcing code exists and passes verification.\n4. Shrink always-on root files such as `AGENTS.md` and `CLAUDE.md` to concise survivors that checks cannot catch. Keep task-specific judgment calls in on-demand skills or path-scoped rules instead of moving them into always-on root files.\n\n",
+      "zh": "1. 删除重述代码、类型、包脚本或现有 linter 或编译器检查已强制执行的规则的声明。\n2. 将范围内剩余的机械可执行声明转换为类型、类型化 API、其错误消息指定替换的 lint 或测试。验证每个新检查是否因真正的违规而失败，然后完全删除替换的散文。切勿在支票旁边留下重复的散文。\n3. 切勿根据未检查或编辑的代码的推测草图删除操作、运行时或安全规则。保持运营、风险和政策护栏，直到存在真正的执行代码并通过验证。\n4. 将始终在线的根文件（例如 `AGENTS.md` 和 `CLAUDE.md`）缩小为检查无法捕获的简洁幸存者。将特定于任务的判断调用保留在按需技能或路径范围规则中，而不是将它们移至始终在线的根文件中。"
+    },
+    {
+      "en": "If zero prose survives Step 2, or if you are reviewing a single short file whose only survivors are concise unencodable operational or policy guardrails, stop here and reply concisely without adding an ablation section or byte-count ceremony. When the caller only asked for an audit and pruned files across multiple docs, close with a brief next-step pointer to Step 3 for the surviving prose instead of padding the reply with an unrun plan.\n\n",
+      "zh": "如果零散文在步骤 2 中幸存下来，或者如果您正在审查一个短文件，其唯一的幸存者是简洁的、不可编码的操作或政策护栏，请在此停止并简洁地回复，而无需添加消融部分或字节计数仪式。当调用者仅要求跨多个文档进行审核和修剪文件时，请以指向步骤 3 的简短下一步指针结束，以获取幸存的散文，而不是用未运行的计划来填充回复。"
+    },
+    {
+      "en": "## 3. Run a blinded ablation eval on surviving prose\n\n",
+      "zh": "## 3. 对幸存的散文进行盲态消融评估"
+    },
+    {
+      "en": "Follow the [Eval playbook](../poteto-mode/playbooks/eval.md) of the **poteto-mode** skill for blinding and grading hygiene whenever surviving prose remains to justify.\n\n",
+      "zh": "遵循 **poteto-mode** 技能的 [评估手册](../poteto-mode/playbooks/eval.md)，在幸存的散文仍有待证明时进行盲法和分级卫生。"
+    },
+    {
+      "en": "1. Pick 1 or 2 representative real tasks from the repository, each with an objective rubric and automated stress or probe tests.\n2. Pre-register the prune rule before running any arm. For example, drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions.\n3. Run 3 fresh isolated replicates per condition on clean commits that differ only in the text under test:\n   - Condition A has the full current instructions and skills.\n   - Condition B has domain-only instructions.\n   - Condition C has minimal root instructions only, with zero skills and zero extra docs.\n4. Audit every run's raw transcript for actual file opens and leaks. Distinguish files the agent actually opened from files merely sitting in the system prompt, and flag any cross-condition read of git history, sibling branches, or other runs.\n5. Grade blinded diffs and built artifacts only. Strip branch names, commit SHAs, and agent notes before grading. Score with automated probe tests plus a separate judge model from another vendor, counterbalancing order for pairwise comparisons.\n\n",
+      "zh": "1. 从存储库中选择 1 或 2 个具有代表性的实际任务，每个任务都有客观的评分标准和自动压力或探针测试。\n2. 在运行任何arm之前预先注册剪枝规则。例如，删除较大的文本集，除非其中值比较小的文本集至少高出 2 个百分点，并且没有探测回归。\n3. 在干净提交上按条件运行 3 个新的隔离复制，这些复制仅在测试文本中有所不同：\n   - 条件 A 具有完整的当前说明和技能。\n   - 条件 B 具有仅限域的指令。\n   - 条件 C 仅具有最少的根指令，零技能和零额外文档。\n4. 审核每次运行的原始记录以了解实际文件打开和泄漏情况。区分代理实际打开的文件和仅位于系统提示符中的文件，并标记 git 历史记录、同级分支或其他运行的任何交叉条件读取。\n5. 仅对盲差异和构建产物进行分级。在评分之前删除分支名称、提交 SHA 和代理注释。通过自动探针测试加上来自其他供应商的单独判断模型进行评分，平衡成对比较的顺序。"
+    },
+    {
+      "en": "## 4. Report, prune by the rule, and encode failures\n\n",
+      "zh": "## 4. 报告、按规则剪枝、编码失败"
+    },
+    {
+      "en": "1. Report the scorecard across Conditions A, B, and C with medians, replicate spreads, probe pass rates, and byte sizes before and after.\n2. List every doc and skill that was never opened, every leak or blinding defect found in transcripts or artifacts, and every case where extra text helped or hurt.\n3. Delete every doc, rule, or skill that fails the pre-registered prune rule. Never rationalize keeping prose that missed the bar.\n4. Convert every recurring failure mode seen across replicates into a test, type, or lint instead of adding new prose.\n",
+      "zh": "1. 报告条件 A、B 和 C 的记分卡，包括前后的中位数、重复分布、探测通过率和字节大小。\n2. 列出从未打开的每一个文档和技能、在记录或产物中发现的每一个泄漏或致盲缺陷，以及额外文本帮助或伤害的每一个案例。\n3. 删除所有未通过预注册修剪规则的文档、规则或技能。永远不要为未达标的散文合理化。\n4. 将重复中出现的每个重复出现的故障模式转换为测试、类型或 lint，而不是添加新的散文。"
+    }
+  ]
+}

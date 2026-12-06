@@ -14,7 +14,7 @@ OUT = ROOT / 'docs/bilingual'
 
 
 def sources():
-    return sorted(p for p in ROOT.rglob('*.md') if not any(x in p.relative_to(ROOT).parts for x in ('.git', '.translation-work', 'translations', 'bilingual', 'node_modules')) and not p.is_relative_to(ROOT / 'skills/statechart/scripts/test/corpus'))
+    return sorted(p for p in ROOT.rglob('*.md') if not any(x in p.relative_to(ROOT).parts for x in ('.git', '.translation-work', 'translations', 'bilingual', 'node_modules')) and not p.is_relative_to(ROOT / 'skills/statechart/scripts/test/corpus') and not p.is_relative_to(ROOT / 'skills/statechart/scripts/test/lean-corpus'))
 
 
 def chunks(text):

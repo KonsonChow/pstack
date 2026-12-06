@@ -1,6 +1,6 @@
 # pstack 中英对照学习版
 
-本版依据上游 commit `157aae39a733135e93d8b5b19ff62c6a84b0ad56`，覆盖原仓库全部 127 份 Markdown 文档，共 2,511 个对照单元。一般按空行分段；列表、表格、frontmatter 和代码块保持为完整单元。
+本版依据 `backnotprop/pstack` commit `0ee0b4e6e8f38209605c4c01c94259304b45fd5d`（pstack 0.15.51），覆盖原仓库全部 121 份 Markdown 文档，共 2,151 个对照单元。一般按空行分段；列表、表格、frontmatter 和代码块保持为完整单元。
 
 正文按英文在前、中文在后的顺序上下对照，用语言和段落位置区分原文与译文，不加逐段标签或引用边框。英文标题保留标题层级，中文标题作为加粗副标题紧随其后。同文的命令、代码及结构标记只展示一次；同一张图片只展示一次，替代文字保留双语说明。命令、路径、API、配置键、模型 slug 和必要术语保留原文；自然语言示例提示词及说明注释按工程语境翻译。英文源文件保持不变。图片和代码文件链接指回原仓库对应文件，文档间的链接优先进入对照版。
 
@@ -17,14 +17,15 @@ python3 scripts/bilingual.py build
 python3 scripts/bilingual.py check
 ```
 
-`build` 生成对照 Markdown。`check` 校验 127 份文档的覆盖、中文字段、原文拼接、源文件 SHA256、标题和链接目标，并确认已生成文件与译文数据一致。上游原文变化会使检查失败，需要重新分段并审校译文；脚本不会自动把旧译文认定为适配新版本。代码与占位符可以保留英文，自动检查不能代替工程语义审校。
+`build` 生成对照 Markdown。`check` 校验 121 份文档的覆盖、中文字段、原文拼接、源文件 SHA256、标题和链接目标，并确认已生成文件与译文数据一致。上游原文变化会使检查失败，需要重新分段并审校译文；脚本不会自动把旧译文认定为适配新版本。代码与占位符可以保留英文，自动检查不能代替工程语义审校。
 
 术语可以在翻译中追加或修正。修改[术语表](./GLOSSARY.md)后，应同时复核使用该术语的译文。
 
-## 总览与同步（2 份）
+## 总览与同步（3 份）
 
 - [MIRROR.md](./MIRROR.md)
 - [README.md](./README.md)
+- [SYNC-LOG.md](./SYNC-LOG.md)
 
 ## 使用指南（11 份）
 
@@ -40,7 +41,12 @@ python3 scripts/bilingual.py check
 - [docs/guide/10-recipes-and-pitfalls.md](./docs/guide/10-recipes-and-pitfalls.md)
 - [docs/guide/README.md](./docs/guide/README.md)
 
-## 工程原则（23 份）
+## 运行环境（2 份）
+
+- [docs/harness/antigravity.md](./docs/harness/antigravity.md)
+- [docs/harness/claude-code.md](./docs/harness/claude-code.md)
+
+## 工程原则（24 份）
 
 - [skills/principle-attack-the-premise/SKILL.md](./skills/principle-attack-the-premise/SKILL.md)
 - [skills/principle-boundary-discipline/SKILL.md](./skills/principle-boundary-discipline/SKILL.md)
@@ -48,6 +54,7 @@ python3 scripts/bilingual.py check
 - [skills/principle-encode-lessons-in-structure/SKILL.md](./skills/principle-encode-lessons-in-structure/SKILL.md)
 - [skills/principle-exhaust-the-design-space/SKILL.md](./skills/principle-exhaust-the-design-space/SKILL.md)
 - [skills/principle-experience-first/SKILL.md](./skills/principle-experience-first/SKILL.md)
+- [skills/principle-explain-the-number/SKILL.md](./skills/principle-explain-the-number/SKILL.md)
 - [skills/principle-fix-root-causes/SKILL.md](./skills/principle-fix-root-causes/SKILL.md)
 - [skills/principle-foundational-thinking/SKILL.md](./skills/principle-foundational-thinking/SKILL.md)
 - [skills/principle-guard-the-context-window/SKILL.md](./skills/principle-guard-the-context-window/SKILL.md)
@@ -66,7 +73,7 @@ python3 scripts/bilingual.py check
 - [skills/principle-test-behavior-not-implementation/SKILL.md](./skills/principle-test-behavior-not-implementation/SKILL.md)
 - [skills/principle-type-system-discipline/SKILL.md](./skills/principle-type-system-discipline/SKILL.md)
 
-## 执行规程（23 份）
+## 执行规程（22 份）
 
 - [skills/poteto-mode/playbooks/authoring-a-skill.md](./skills/poteto-mode/playbooks/authoring-a-skill.md)
 - [skills/poteto-mode/playbooks/autonomous-run.md](./skills/poteto-mode/playbooks/autonomous-run.md)
@@ -80,7 +87,6 @@ python3 scripts/bilingual.py check
 - [skills/poteto-mode/playbooks/investigation.md](./skills/poteto-mode/playbooks/investigation.md)
 - [skills/poteto-mode/playbooks/multi-phase-plan.md](./skills/poteto-mode/playbooks/multi-phase-plan.md)
 - [skills/poteto-mode/playbooks/opening-a-pr.md](./skills/poteto-mode/playbooks/opening-a-pr.md)
-- [skills/poteto-mode/playbooks/orchestrate.md](./skills/poteto-mode/playbooks/orchestrate.md)
 - [skills/poteto-mode/playbooks/pause-safely.md](./skills/poteto-mode/playbooks/pause-safely.md)
 - [skills/poteto-mode/playbooks/perf-issue.md](./skills/poteto-mode/playbooks/perf-issue.md)
 - [skills/poteto-mode/playbooks/prototype.md](./skills/poteto-mode/playbooks/prototype.md)
@@ -92,43 +98,46 @@ python3 scripts/bilingual.py check
 - [skills/poteto-mode/playbooks/visual-parity.md](./skills/poteto-mode/playbooks/visual-parity.md)
 - [skills/poteto-mode/playbooks/worktree-cleanup.md](./skills/poteto-mode/playbooks/worktree-cleanup.md)
 
-## Skills 与参考材料（55 份）
+## 技能与参考资料（46 份）
 
 - [skills/architect/SKILL.md](./skills/architect/SKILL.md)
-- [skills/architect/references/design-red-flags.md](./skills/architect/references/design-red-flags.md)
-- [skills/architect/references/rationale-template.md](./skills/architect/references/rationale-template.md)
-- [skills/architect/references/runner-prompt.md](./skills/architect/references/runner-prompt.md)
 - [skills/arena/SKILL.md](./skills/arena/SKILL.md)
 - [skills/automate-me/SKILL.md](./skills/automate-me/SKILL.md)
+- [skills/benchmark-checklist/SKILL.md](./skills/benchmark-checklist/SKILL.md)
 - [skills/blast-radius/SKILL.md](./skills/blast-radius/SKILL.md)
 - [skills/bro/SKILL.md](./skills/bro/SKILL.md)
+- [skills/correct/SKILL.md](./skills/correct/SKILL.md)
+- [skills/create-formal-verification-skill/SKILL.md](./skills/create-formal-verification-skill/SKILL.md)
 - [skills/create-verification-skill/SKILL.md](./skills/create-verification-skill/SKILL.md)
 - [skills/create-verification-skill/references/feature-map-example/README.md](./skills/create-verification-skill/references/feature-map-example/README.md)
 - [skills/create-verification-skill/references/feature-map-example/create-note.md](./skills/create-verification-skill/references/feature-map-example/create-note.md)
 - [skills/create-verification-skill/references/feature-map-example/search.md](./skills/create-verification-skill/references/feature-map-example/search.md)
 - [skills/figure-it-out/SKILL.md](./skills/figure-it-out/SKILL.md)
 - [skills/how/SKILL.md](./skills/how/SKILL.md)
-- [skills/how/references/explainer-prompt.md](./skills/how/references/explainer-prompt.md)
-- [skills/how/references/explorer-prompt.md](./skills/how/references/explorer-prompt.md)
+- [skills/in-your-own-words/SKILL.md](./skills/in-your-own-words/SKILL.md)
 - [skills/interrogate/SKILL.md](./skills/interrogate/SKILL.md)
-- [skills/interrogate/references/code-quality-review.md](./skills/interrogate/references/code-quality-review.md)
-- [skills/interrogate/references/lead-judgment.md](./skills/interrogate/references/lead-judgment.md)
-- [skills/interrogate/references/reviewer-prompt.md](./skills/interrogate/references/reviewer-prompt.md)
-- [skills/interrogate/references/rubric.md](./skills/interrogate/references/rubric.md)
+- [skills/ketchup/SKILL.md](./skills/ketchup/SKILL.md)
+- [skills/ketchup-video/SKILL.md](./skills/ketchup-video/SKILL.md)
+- [skills/maintain-formal-verification-skill/SKILL.md](./skills/maintain-formal-verification-skill/SKILL.md)
 - [skills/maintain-verification-skill/SKILL.md](./skills/maintain-verification-skill/SKILL.md)
 - [skills/make-bot-ui/SKILL.md](./skills/make-bot-ui/SKILL.md)
 - [skills/no-comments/SKILL.md](./skills/no-comments/SKILL.md)
 - [skills/no-comments/references/comment-sicko.md](./skills/no-comments/references/comment-sicko.md)
+- [skills/no-prose/SKILL.md](./skills/no-prose/SKILL.md)
+- [skills/poteto-help/SKILL.md](./skills/poteto-help/SKILL.md)
+- [skills/poteto-help/references/prompting.md](./skills/poteto-help/references/prompting.md)
+- [skills/poteto-help/references/recipes.md](./skills/poteto-help/references/recipes.md)
 - [skills/poteto-mode/SKILL.md](./skills/poteto-mode/SKILL.md)
 - [skills/poteto-mode/references/bugbot-triage.md](./skills/poteto-mode/references/bugbot-triage.md)
+- [skills/poteto-mode/worker.md](./skills/poteto-mode/worker.md)
 - [skills/recall/SKILL.md](./skills/recall/SKILL.md)
 - [skills/reflect/SKILL.md](./skills/reflect/SKILL.md)
-- [skills/reflect/references/divergent-reviewer.md](./skills/reflect/references/divergent-reviewer.md)
-- [skills/reflect/references/judgment-reviewer.md](./skills/reflect/references/judgment-reviewer.md)
-- [skills/reflect/references/synthesizer.md](./skills/reflect/references/synthesizer.md)
-- [skills/reflect/references/tooling-reviewer.md](./skills/reflect/references/tooling-reviewer.md)
+- [skills/reframe/SKILL.md](./skills/reframe/SKILL.md)
 - [skills/setup-pstack/SKILL.md](./skills/setup-pstack/SKILL.md)
+- [skills/sharpen/SKILL.md](./skills/sharpen/SKILL.md)
 - [skills/show-me-your-work/SKILL.md](./skills/show-me-your-work/SKILL.md)
+- [skills/statechart/SKILL.md](./skills/statechart/SKILL.md)
+- [skills/statechart/references/render.md](./skills/statechart/references/render.md)
 - [skills/swarm/SKILL.md](./skills/swarm/SKILL.md)
 - [skills/tdd/SKILL.md](./skills/tdd/SKILL.md)
 - [skills/teach/SKILL.md](./skills/teach/SKILL.md)
@@ -137,26 +146,11 @@ python3 scripts/bilingual.py check
 - [skills/typescript-best-practices/references/patterns.md](./skills/typescript-best-practices/references/patterns.md)
 - [skills/unslop/SKILL.md](./skills/unslop/SKILL.md)
 - [skills/why/SKILL.md](./skills/why/SKILL.md)
-- [skills/why/references/epistemics.md](./skills/why/references/epistemics.md)
-- [skills/why/references/investigator-prompt.md](./skills/why/references/investigator-prompt.md)
-- [skills/why/references/source-playbook.md](./skills/why/references/source-playbook.md)
-- [skills/why/references/sources/code-archaeology.md](./skills/why/references/sources/code-archaeology.md)
-- [skills/why/references/sources/databricks.md](./skills/why/references/sources/databricks.md)
-- [skills/why/references/sources/datadog.md](./skills/why/references/sources/datadog.md)
-- [skills/why/references/sources/incident-postmortem.md](./skills/why/references/sources/incident-postmortem.md)
-- [skills/why/references/sources/linear.md](./skills/why/references/sources/linear.md)
-- [skills/why/references/sources/notion.md](./skills/why/references/sources/notion.md)
-- [skills/why/references/sources/sentry.md](./skills/why/references/sources/sentry.md)
-- [skills/why/references/sources/slack.md](./skills/why/references/sources/slack.md)
-- [skills/why/references/synthesizer-prompt.md](./skills/why/references/synthesizer-prompt.md)
 
-## Agent 角色（2 份）
+## 代理与自动化（13 份）
 
 - [agents/comment-sicko.md](./agents/comment-sicko.md)
 - [agents/poteto-agent.md](./agents/poteto-agent.md)
-
-## Benny 自动化（11 份）
-
 - [automations/benny/FOR_AGENTS.md](./automations/benny/FOR_AGENTS.md)
 - [automations/benny/README.md](./automations/benny/README.md)
 - [automations/benny/skills/reproduce-and-fix-issues/SKILL.md](./automations/benny/skills/reproduce-and-fix-issues/SKILL.md)

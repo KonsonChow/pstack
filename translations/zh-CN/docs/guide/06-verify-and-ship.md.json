@@ -1,6 +1,6 @@
 {
   "source": "docs/guide/06-verify-and-ship.md",
-  "sha256": "3f761af6629969d1d7d957c6a2cdadb41f1c098c14d6bbe8c2a5d3855a4b4409",
+  "sha256": "994366cec9bd2ad73e32ab3bcea516d0f063f848602efb32c51ebf801e526a8b",
   "blocks": [
     {
       "en": "# Verify the result and open a PR\n\n",
@@ -187,8 +187,8 @@
       "zh": "```text\n/statechart what the user sees when they edit a note offline\n```\n\n"
     },
     {
-      "en": "[`/statechart`](../../skills/statechart/SKILL.md) draws a Mermaid statechart of what the user sees, generated from a TLA+ model, so the picture and the checked model can't drift apart. The reader's rules (\"you never see Synced while you're offline\") become invariants. The chart marks each state that breaks a rule, and the report gives the shortest path to it in the reader's words. Before the hand-off, the agent reproduces each bug path in the real code, so a modeling error doesn't reach the reader as a bug.\n\n",
-      "zh": "[`/statechart`](../../skills/statechart/SKILL.md) 从 TLA+ 模型生成用户视角的 Mermaid 状态图，使图示与检查模型保持一致。读者的规则，例如“离线时绝不会显示已同步”，成为不变量。图中标记每个违反规则的状态，报告以读者的语言给出到达它的最短路径。交付前，代理在真实代码中复现每条缺陷路径，避免把建模错误当成产品缺陷交给读者。\n\n"
+      "en": "[`/statechart`](../../skills/statechart/SKILL.md) draws a Mermaid statechart of what the user sees, generated from a TLA+ model, so the picture and the checked model can't drift apart. The reader's rules (\"you never see Synced while you're offline\") become invariants. The chart marks each state that breaks a rule, and the report gives the shortest path to it in the reader's words. Before the hand-off, the agent reproduces each bug path in the real code, so a modeling error doesn't reach the reader as a bug. It also compiles a Lean 4 proof into a lemma dependency flowchart and proof tree, flagging unproven gaps, failing steps, native code, and custom axioms.\n\n",
+      "zh": "[`/statechart`](../../skills/statechart/SKILL.md) 绘制用户所看到的 Mermaid 状态图，该状态图是从 TLA+ 模型生成的，因此图片和检查的模型不会偏离。读者的规则（“当你离线时你永远不会看到同步”）成为不变的。该图表标记了每个违反规则的州，报告用读者的话给出了到达该州的最短路径。在移交之前，代理会在真实代码中重现每个错误路径，因此建模错误不会作为错误到达读者。它还将 Lean 4 证明编译为引理依赖流程图和证明树，标记未经证明的间隙、失败步骤、本机代码和自定义公理。"
     },
     {
       "en": "## Open the PR\n\n",
@@ -199,8 +199,8 @@
       "zh": "```text\n/poteto-mode 创建 PR。拆成小而有序的提交，在描述中附上证据。\n```"
     },
     {
-      "en": "The [Opening a PR playbook](../../skills/poteto-mode/playbooks/opening-a-pr.md) works from a worktree, rebases the work into small ordered commits, cleans the diff, unslops the prose, and returns the PR link. Five narrow PRs beat one fat one, and stacked follow-ups beat a growing branch.\n\n",
-      "zh": "[Opening a PR 执行规程](../../skills/poteto-mode/playbooks/opening-a-pr.md) 会在 worktree 中工作，通过 rebase 整理成小而有序的提交，清理 diff 和文字中的 AI 套话，最后返回 PR 链接。五个范围明确的小 PR 优于一个庞大的 PR，按依赖关系叠加后续 PR 也优于让同一个分支持续膨胀。"
+      "en": "The [Opening a PR playbook](../../skills/poteto-mode/playbooks/opening-a-pr.md) works from a worktree, rebases the work into small landable commits, cleans the diff, writes a one-minute briefing as the body, and opens the PR ready. Stacked follow-ups beat a growing branch.\n\n",
+      "zh": "[打开 PR 剧本](../../skills/poteto-mode/playbooks/opening-a-pr.md) 从工作树开始工作，将工作重新调整为小的可登陆提交，清理差异，编写一分钟的简报作为正文，然后打开 PR 准备就绪。堆叠的后续分支击败了不断增长的分支。"
     },
     {
       "en": "## Drive the PR to merge-ready with Babysit\n\n",
@@ -215,8 +215,8 @@
       "zh": "```text\n/poteto-mode 跟进这个 PR，让检查全部通过。\n```"
     },
     {
-      "en": "Babysit watches the PR, with a bundled watcher on GitHub or the Origin CLI when it's available, and takes blockers in order: conflicts, then review threads, then CI. Every known fix batches into one push, so the checks restart once instead of after every fix. The comment triage is skeptical, because humans and bots file real catches and noise in the same list. A real finding gets a fix, and noise gets dismissed with the disproof posted on the thread. When all you want is status, ask smaller and Babysit answers without starting the loop:\n\n",
-      "zh": "Babysit 使用仓库附带的监视工具持续查看 PR，并按顺序处理阻碍：先冲突，再评审讨论，最后 CI。所有已知修复集中到一次推送中，让检查只重跑一次，避免每改一项就重新触发。处理评论时会保持审慎，因为人和 bot 都可能把真实问题和噪声放在同一份列表里。真实问题要修复，噪声则在讨论串中贴出反证并驳回。如果只想查状态，缩小要求即可；Babysit 会直接回答，不会启动持续循环： GitHub 上使用捆绑的 watcher；Origin CLI 可用时也可使用它。\n\n"
+      "en": "Babysit watches the PR, with a bundled watcher on GitHub or the Origin CLI when it's available, and takes blockers in order: conflicts, then review threads, then CI. It never rebases or force-pushes. A conflict or a stale base comes back to you with the branch that needs the rebase. The comment triage is skeptical, because humans and bots file real catches and noise in the same list. A real finding gets a fix, and noise gets dismissed with the disproof posted on the thread. When all you want is status, ask smaller and Babysit answers without starting the loop:\n\n",
+      "zh": "Babysit 通过 GitHub 或 Origin CLI 上的捆绑观察程序（如果可用）来观察 PR，并按顺序采取阻止措施：冲突，然后审查线程，然后 CI。它永远不会变基或强制推送。冲突或陈旧的基础会随着需要变基的分支返回给您。评论分类是值得怀疑的，因为人类和机器人将真实的捕获和噪音记录在同一个列表中。真正的发现得到了修复，噪音也随着帖子上发布的反驳而被消除。当你想要的只是状态时，询问较小的和保姆的答案而不启动循环："
     },
     {
       "en": "```text\n/poteto-mode check on pr 123. anything outstanding?\n```\n\n",

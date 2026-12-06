@@ -1,6 +1,6 @@
 {
   "source": "skills/principle-test-behavior-not-implementation/SKILL.md",
-  "sha256": "f7223698623b6a26fea49c751e466b38e6691b1f32ce841d3983e7ffbe2b74a6",
+  "sha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d",
   "blocks": [
     {
       "en": "---\nname: principle-test-behavior-not-implementation\ndescription: \"Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change.\"\ndisable-model-invocation: true\n---\n\n",
@@ -11,28 +11,20 @@
       "zh": "# 测试行为，而非实现\n\n"
     },
     {
-      "en": "A test is a claim about what the code does for its users: a caller, an end user, or another service. Behavior is what those users can observe through the interface they use. That includes return values, errors, state they can read back, and effects on systems outside the code, such as a request sent, a row written, or a message emitted. Implementation is what they cannot observe: private helpers, internal call order, intermediate data, and which internal collaborator did the work.\n\n",
-      "zh": "测试声明代码为调用者、最终用户或其他服务做什么。行为是这些使用者通过接口能观察到的结果，包括返回值、错误、可回读状态，以及发送请求、写入记录、发出消息等外部效果。实现则是不可观察的内部细节：私有辅助函数、内部调用顺序、中间数据，以及由哪个内部组件完成工作。\n\n"
+      "en": "A test is a claim about what users of the code can observe through its interface: return values, errors, state they can read back, and effects on outside systems. Private helpers, internal call order, and intermediate data are implementation.\n\n",
+      "zh": "测试是关于代码的用户可以通过其接口观察到的内容的声明：返回值、错误、他们可以读回的状态以及对外部系统的影响。私有助手、内部调用顺序和中间数据都是实现。"
     },
     {
       "en": "Judge each test against two imagined edits:\n\n",
       "zh": "用两种假想修改判断每个测试：\n\n"
     },
     {
-      "en": "- **Break the behavior.** Make the code return a wrong value, skip an effect, or do the effect twice. If the test still passes, it proves nothing. The usual causes are an assertion looser than the contract, an expected value computed by the code under test, a restated constant or prompt string that never runs the code that reads it, and an assertion on data that the test built itself.\n- **Change the internals.** Keep every observable result the same and restructure the code underneath. If the test now fails, it is pinned to the implementation. It will need a rewrite on every refactor and still catches no bug.\n\n",
-      "zh": "- **破坏行为。** 返回错误值、跳过效果或执行两次。如果测试仍通过，就没有证明力。常见原因是断言比合同宽松、用被测代码计算期望、只复述从未实际使用的常量或提示词，以及只断言测试自己构造的数据。\n- **改变内部实现。** 保持全部可观察结果，调整底层结构。如果测试失败，它就绑定了实现，每次重构都需重写，却没有抓住真实缺陷。\n\n"
+      "en": "- **Break the behavior** (a wrong value, a skipped or doubled effect). If the test still passes, it proves nothing. The usual causes are a loose assertion, an expected value computed by the code under test, and an assertion on data the test built itself.\n- **Change the internals** and keep every observable result. If the test fails, it is pinned to the implementation.\n\n",
+      "zh": "- **破坏行为**（错误的值、跳过或加倍的效果）。如果测试仍然通过，就证明不了什么。通常的原因是松散的断言、由被测代码计算的预期值以及对测试本身构建的数据的断言。\n- **更改内部结构**并保留每个可观察到的结果。如果测试失败，则将其固定到实现中。"
     },
     {
-      "en": "Keep a test that catches the first edit and survives the second. Rewrite or delete the rest. To write a test that does both, drive the code through its users' interface with a concrete input. Derive the expected value from the requirement, not from a run of the code. Assert what the contract promises, no less and no more.\n\n",
-      "zh": "保留能抓住第一种修改、又能容忍第二种修改的测试。其余改写或删除。通过使用者接口传入具体输入，从需求推导期望，不从被测代码的运行结果推导。断言合同承诺的全部内容，不多也不少。\n\n"
-    },
-    {
-      "en": "The contract decides, not the shape of the assertion. When \"an empty cart never charges\" is the promise, an assertion that the payment client got no call is behavior. Pair it with a case where the charge happens, so that the test shows it can see a call. The payload that a mocked external service receives is behavior, because that service observes it. A call to an internal helper is implementation, because no user can see it. An empty list is the exact answer when no record matches, and a hollow check when the test only needs some result. An exact error message pins wording that no caller reads. The error type that callers branch on is the contract.\n\n",
-      "zh": "由合同决定，而非断言形式。“空购物车绝不扣款”时，断言支付客户端未被调用是行为，应搭配会扣款的正例，证明测试能观察调用。外部服务收到的模拟载荷是行为，因为服务可观察它；内部辅助函数调用是实现。没有匹配记录时，空列表是精确答案；测试只需要某个结果时，检查空列表则可能没有意义。无人依赖的精确错误文案只绑定措辞，调用者据以分支的错误类型才是合同。\n\n"
-    },
-    {
-      "en": "A test can pin an invariant instead of a call, such as a key that must exist in two tables or a compile-time type check. The invariant is the behavior.\n",
-      "zh": "测试也可以固定不变量而非调用，例如两个表都必须存在某个键，或编译期类型检查。不变量本身就是行为。\n\n"
+      "en": "Keep a test that catches the first edit and survives the second. Rewrite or delete the rest. Drive the code through its public interface with a concrete input, and derive the expected value from the requirement. What an external service receives is behavior. A call to an internal helper is not. Pair \"this never happens\" with a case where it does happen. Assert the error type that callers branch on, not the message.\n",
+      "zh": "进行一个测试，捕获第一次编辑并在第二次编辑中幸存下来。重写或删除其余部分。通过具有具体输入的公共接口驱动代码，并从需求中得出预期值。外部服务接收到的是行为。调用内部助手则不然。将“这永远不会发生”与确实发生的情况配对。断言调用者分支的错误类型，而不是消息。"
     }
   ]
 }

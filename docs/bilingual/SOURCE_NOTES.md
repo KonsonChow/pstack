@@ -21,7 +21,3 @@
 ## MIRROR 中的 upstream 是分支名
 
 [`MIRROR.md`](./MIRROR.md) 描述 `backnotprop/pstack` 自身如何同步 `cursor/plugins/pstack`，其中的 `upstream` 是用于保存 Cursor 原文件的分支。当前 fork 的 Git remote `upstream` 指向 `backnotprop/pstack`，两者不是同一个概念。阅读同步命令时要辨明它描述的仓库层级。
-
-## 一个链接是模板占位符
-
-[`why` 综合提示词](./skills/why/references/synthesizer-prompt.md) 含有 Markdown 链接目标 `url`。这是引用格式示例，不是真实仓库路径。链接检查将它记录为源文档占位符，不把它当作翻译引入的失效链接。

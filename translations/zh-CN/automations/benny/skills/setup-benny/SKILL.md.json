@@ -1,6 +1,6 @@
 {
   "source": "automations/benny/skills/setup-benny/SKILL.md",
-  "sha256": "5a3cbe63360c9f6373b6cb6c79a1eaf7e0eba181bfaa1577e2e6431af3407282",
+  "sha256": "1b1298536804eef289718f497a42f48aec135c8f4175b03e5ecfa11075758c59",
   "blocks": [
     {
       "en": "---\nname: setup-benny\ndescription: Configure Benny and prepare its triage and repro automations. Use when installing Benny or changing its Slack, tracker, repository, routing, control, model, or budget settings.\ndisable-model-invocation: true\n---\n\n",
@@ -71,8 +71,8 @@
       "zh": "重新加载目标项目，或启动一个以该项目为根目录的新 agent。确认以下共享 pstack skill 能从项目范围正确解析："
     },
     {
-      "en": "- `how`\n- `why`\n- `tdd`\n- `unslop`\n- `principle-separate-before-serializing-shared-state`\n- `principle-minimize-reader-load`\n- `principle-guard-the-context-window`\n- `principle-sequence-verifiable-units`\n- `principle-fix-root-causes`\n- `principle-prove-it-works`\n\n",
-      "zh": "- `how`\n- `why`\n- `tdd`\n- `unslop`\n- `principle-separate-before-serializing-shared-state`\n- `principle-minimize-reader-load`\n- `principle-guard-the-context-window`\n- `principle-sequence-verifiable-units`\n- `principle-fix-root-causes`\n- `principle-prove-it-works`"
+      "en": "- `why`\n- `tdd`\n- `unslop`\n- `principle-separate-before-serializing-shared-state`\n- `principle-minimize-reader-load`\n- `principle-guard-the-context-window`\n- `principle-sequence-verifiable-units`\n- `principle-fix-root-causes`\n- `principle-prove-it-works`\n\n",
+      "zh": "- `why`\n- `tdd`\n- `unslop`\n- `principle-separate-before-serializing-shared-state`\n- `principle-minimize-reader-load`\n- `principle-guard-the-context-window`\n- `principle-sequence-verifiable-units`\n- `principle-fix-root-causes`\n- `principle-prove-it-works`"
     },
     {
       "en": "Do not count a skill loaded from the current session or a user-scoped plugin. The check must show that a fresh agent in the target repository receives pstack through project settings.\n\n",

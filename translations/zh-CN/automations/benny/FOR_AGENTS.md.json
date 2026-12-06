@@ -1,6 +1,6 @@
 {
   "source": "automations/benny/FOR_AGENTS.md",
-  "sha256": "a125e317dec1b8731fdc71f404c669f1127a73af932f7a7b8b8744a5542328a7",
+  "sha256": "17d370bf1d97e12924a5b291fa183f2270c310836c3355617fcc97d65b0b2bd1",
   "blocks": [
     {
       "en": "# benny automation intent\n\n",
@@ -35,8 +35,8 @@
       "zh": "### 共同规则\n\n"
     },
     {
-      "en": "- i want the source channel and root thread coordinates to stay immutable for the whole run.\n- i treat utility and debug bots as evidence, not delegation or fix ownership.\n- i allow subagents to help, but they cannot post to slack or receive slack credentials.\n- i want this entire pack committed at `.cursor/automations/benny/` in the target repository. its `SKILL.md` files are direct automation instructions, not registered plugin skills.\n- i want pstack enabled through the target repository's committed `.cursor/settings.json` only for shared dependencies such as `how`, `why`, `tdd`, `unslop`, and the required principle skills.\n- i want each live automation prompt to read its committed operational file directly. i do not want plugin cache paths, copied excerpts, or slash-skill discovery.\n- i keep user-owned configuration, feature maps, routing maps, and secrets outside `.cursor/automations/benny/` so pack refreshes cannot overwrite them.\n- i want both automations to fail closed when channel coordinates, tracker access, the control adapter, or the feature map are missing or uncertain.\n- i want draft pull requests only. do not merge or deploy.\n\n",
-      "zh": "- 来源频道及根讨论坐标，在整个执行过程中保持不变。\n- 工具 bot 和调试 bot 视为证据，不视为委派执行者或修复负责人。\n- 允许 subagent 协助，但它们不能发 Slack 消息，也不能获得 Slack 凭据。\n- 整套包提交到目标仓库的 `.cursor/automations/benny/`。其中 `SKILL.md` 是直接供自动化读取的指令，不是注册的插件 skill。\n- 仅通过目标仓库已提交的 `.cursor/settings.json` 启用 pstack，用来提供 `how`、`why`、`tdd`、`unslop` 及必需原则 skill 等共享依赖。\n- 每个实际运行的 automation 提示词直接读取其已提交的操作文件，不用插件缓存路径、复制片段或斜线 skill 发现机制。\n- 用户配置、功能验证清单、路由表和秘密放在 `.cursor/automations/benny/` 外，避免刷新包时覆盖。\n- 频道坐标、tracker 权限、操作适配器或功能验证清单缺失或不确定时，两个自动化都默认停止，不继续执行。\n- 只创建 draft PR，不合并、不部署。\n\n"
+      "en": "- i want the source channel and root thread coordinates to stay immutable for the whole run.\n- i treat utility and debug bots as evidence, not delegation or fix ownership.\n- i allow subagents to help, but they cannot post to slack or receive slack credentials.\n- i want this entire pack committed at `.cursor/automations/benny/` in the target repository. its `SKILL.md` files are direct automation instructions, not registered plugin skills.\n- i want pstack enabled through the target repository's committed `.cursor/settings.json` only for shared dependencies such as `why`, `tdd`, `unslop`, and the required principle skills.\n- i want each live automation prompt to read its committed operational file directly. i do not want plugin cache paths, copied excerpts, or slash-skill discovery.\n- i keep user-owned configuration, feature maps, routing maps, and secrets outside `.cursor/automations/benny/` so pack refreshes cannot overwrite them.\n- i want both automations to fail closed when channel coordinates, tracker access, the control adapter, or the feature map are missing or uncertain.\n- i want draft pull requests only. do not merge or deploy.\n\n",
+      "zh": "- 我希望源通道和根线程坐标在整个运行过程中保持不变。\n- 我将实用程序和调试机器人视为证据，而不是委托或修复所有权。\n- 我允许子代理提供帮助，但他们不能发布到 slack 或接收 slack 凭证。\n- 我希望将整个包提交到目标存储库中的 `.cursor/automations/benny/` 处。它的`SKILL.md`文件是直接的自动化指令，没有注册插件技能。\n- 我希望通过目标存储库提交的 `.cursor/settings.json` 启用 pstack，仅适用于共享依赖项，例如 `why`、`tdd`、`unslop` 以及所需的原理技能。\n- 我希望每个实时自动化提示直接读取其提交的操作文件。我不需要插件缓存路径、复制的摘录或斜线技能发现。\n- 我将用户拥有的配置、功能映射、路由映射和机密保留在 `.cursor/automations/benny/` 之外，因此包刷新无法覆盖它们。\n- 当通道坐标、跟踪器访问、控制适配器或特征图丢失或不确定时，我希望两个自动化都无法关闭。\n- 我只想要草案拉取请求。不要合并或部署。"
     },
     {
       "en": "### my configuration\n\n",
@@ -75,8 +75,8 @@
       "zh": "保留所有无关设置和插件。现有文件用 JSONC 时，保留注释及有效 JSONC 语法。\n\n"
     },
     {
-      "en": "i want verification from a fresh agent rooted in the target repository. confirm that pstack's `how`, `why`, `tdd`, `unslop`, and the principle skills used by benny resolve in project scope. do not count skills loaded from the current session or a user-scoped install.\n\n",
-      "zh": "由一个以目标仓库为根的新 agent 验证。确认 pstack 的 `how`、`why`、`tdd`、`unslop` 和 benny 使用的原则 skill，在项目作用域可解析。不能把当前会话已加载或用户级安装的 skill 算进去。\n\n"
+      "en": "i want verification from a fresh agent rooted in the target repository. confirm that pstack's `why`, `tdd`, `unslop`, and the principle skills used by benny resolve in project scope. do not count skills loaded from the current session or a user-scoped install.\n\n",
+      "zh": "我想要来自植根于目标存储库的新代理的验证。确认pstack的`why`、`tdd`、`unslop`以及benny在项目范围内使用的原理技能。不计算从当前会话或用户范围的安装加载的技能。"
     },
     {
       "en": "if project-scoped plugins are unavailable or any shared dependency does not resolve, stop and explain what failed. do not add `.cursor/automations/benny/skills/` to a plugin manifest or expect its files to appear in the slash-skill list.\n\n",

@@ -1,6 +1,6 @@
 {
   "source": "skills/sharpen/SKILL.md",
-  "sha256": "563dfc460c605d311e650726288e2f1cbd61eab817db178d6e7e29643e07e7a2",
+  "sha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
   "blocks": [
     {
       "en": "---\nname: sharpen\ndescription: \"Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen.\"\ndisable-model-invocation: true\n---\n\n",
@@ -19,8 +19,8 @@
       "zh": "然后把我的提示词改写为恰好要求这些内容。\n\n"
     },
     {
-      "en": "Leave choices that are mine to make open instead of deciding them.\n",
-      "zh": "保留应由我作出的选择，不替我决定。\n\n"
+      "en": "Have the rewritten prompt ask the agent to prototype any choice an experiment can settle and recommend an option based on what it observed. Leave product or preference choices that no experiment can settle for me to make.\n",
+      "zh": "让重写的提示要求代理对实验可以解决的任何选择进行原型设计，并根据观察到的情况推荐一个选项。留下任何实验都无法让我做出的产品或偏好选择。"
     }
   ]
 }

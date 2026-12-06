@@ -1,6 +1,6 @@
 {
   "source": "skills/principle-fix-root-causes/SKILL.md",
-  "sha256": "8df3c8c3fe57eb0055a5c8efab8ab144557fdf301da70b1cdc77a3a3ef3f3052",
+  "sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
   "blocks": [
     {
       "en": "---\nname: principle-fix-root-causes\ndescription: \"Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.\"\ndisable-model-invocation: true\n---\n\n",
@@ -11,16 +11,12 @@
       "zh": "# 修复根因\n\n"
     },
     {
-      "en": "When debugging, fix the fault, not the place where it surfaced. The symptom is where a wrong state became visible. The root cause is the first place the system did something it should not do, or failed to handle a state it should handle.\n\n",
-      "zh": "调试时修复错误本身，而不只处理显现位置。症状是错误状态变得可见的位置，根因是系统第一次作出错误动作，或未处理它本应处理的状态的位置。\n\n"
+      "en": "Fix the fault, not the place where it surfaced. The root cause is the first place the system did something it should not do, or failed to handle a state it should handle.\n\n",
+      "zh": "修复故障，而不是故障出现的地方。根本原因是系统首先做了不应该做的事情，或者未能处理它应该处理的状态。"
     },
     {
-      "en": "**Why:** A symptom fix hides the evidence and leaves the fault free to surface somewhere else. Each one makes the system harder to reason about, because the code now carries a workaround for a bug that nobody named.\n\n",
-      "zh": "**原因：** 只修症状会隐藏证据，让错误在其他位置再次显现。每个变通方案都增加理解成本，因为代码承载了一个无人明确指出的缺陷。\n\n"
-    },
-    {
-      "en": "**Pattern:**\n- Reproduce first.\n- Ask \"why\" at each step until the answer is a wrong decision in the code, not a consequence of an earlier one.\n- When stuck, instrument. Read the actual error and the actual state. Do not guess.\n- Ask whether the state that triggered the symptom is legitimate. If the system may be in that state, the code that broke on it is the root cause, and handling the state there is the fix. If the state should never exist, a check where it broke hides the bug. Find what produced the state. Guards, retries, swallowed errors, clamped values, and discarded state are the usual ways to hide a bug.\n- When something fails only after a restart, suspect persisted state first: config files, caches, lock files, serialized state.\n- Check for the pattern, not just the instance. Find every place with the same fault and fix them all.\n- If a workaround needs a paragraph-long comment to justify it, the code is wrong. Fix the code, not the comment.\n- If the deciding fact took a deep dig to find, propose the cheap, always-on signal that would have shown it at first look.\n",
-      "zh": "**做法：**\n- 先复现。\n- 逐步问“为什么”，直到找到代码中的错误决策，而非此前错误的后果。\n- 卡住时加观测，读取真实错误和状态，不猜测。\n- 判断触发症状的状态是否合法。如果系统可以处于该状态，在此失败的代码就是根因，在此处理才是修复；状态不应存在时，失败处的防护会掩盖缺陷，应追查状态来源。防护、重试、吞错、截断值、丢弃状态都可能掩盖缺陷。\n- 只在重启后失败时，优先检查配置、缓存、锁文件和序列化数据等持久状态。\n- 查找整个错误模式，不只当前实例，修复所有同类位置。\n- 变通方案若需要长段注释辩护，应修复代码，而不是注释。\n- 关键事实若需深挖才找到，提出能在首次观察就暴露它的低成本常驻信号。\n\n"
+      "en": "- Reproduce first. Ask \"why\" until the answer is a wrong decision in the code. When stuck, instrument and read the actual state.\n- Ask whether the state that triggered the symptom is legitimate. If it is, handle it where the code broke. If it should never exist, a check there hides the bug, so find what produced it. Guards, retries, swallowed errors, clamped values, and discarded state are the usual ways to hide a bug.\n- Fix the pattern, not the instance. Find every place with the same fault.\n- If the deciding fact took a deep dig, propose the cheap, always-on signal that would have shown it at first look.\n",
+      "zh": "- 首先重现。问“为什么”，直到答案是代码中的错误决定。当卡住时，检测并读取实际状态。\n- 询问触发症状的状态是否合法。如果是，请在代码损坏的地方进行处理。如果它不应该存在，则检查会隐藏该错误，因此请找出产生该错误的原因。保护、重试、吞噬错误、限制值和丢弃状态是隐藏错误的常用方法。\n- 修复模式，而不是实例。找出所有有相同故障的地方。\n- 如果决定性事实需要深入挖掘，请提出乍一看就能显示出来的廉价且始终在线的信号。"
     }
   ]
 }

@@ -4,192 +4,192 @@
       "repository": "backnotprop/pstack",
       "label": "独立仓库",
       "path": null,
-      "checked_at": "2026-11-09T08:59:28+00:00",
-      "head": "0b239bbfa26674efd5c371055eadfc5f488ac1be",
-      "imported": "0b239bbfa26674efd5c371055eadfc5f488ac1be",
+      "checked_at": "2026-12-06T12:15:29+00:00",
+      "head": "0ee0b4e6e8f38209605c4c01c94259304b45fd5d",
+      "imported": "0ee0b4e6e8f38209605c4c01c94259304b45fd5d",
       "api_url": "https://api.github.com/repos/backnotprop/pstack/commits?sha=main&per_page=30",
       "history_url": "https://github.com/backnotprop/pstack/commits/main",
-      "compare_url": "https://github.com/backnotprop/pstack/compare/0b239bbfa26674efd5c371055eadfc5f488ac1be...0b239bbfa26674efd5c371055eadfc5f488ac1be",
+      "compare_url": "https://github.com/backnotprop/pstack/compare/0ee0b4e6e8f38209605c4c01c94259304b45fd5d...0ee0b4e6e8f38209605c4c01c94259304b45fd5d",
       "commits": [
         {
-          "sha": "0b239bbfa26674efd5c371055eadfc5f488ac1be",
-          "date": "2026-11-09T06:09:16Z",
-          "subject": "README: use the new glass Plannotator icon in the sponsor cards",
-          "url": "https://github.com/backnotprop/pstack/commit/0b239bbfa26674efd5c371055eadfc5f488ac1be"
+          "sha": "0ee0b4e6e8f38209605c4c01c94259304b45fd5d",
+          "date": "2026-12-06T00:24:11-05:00",
+          "subject": "Sync log: 2026-12-06, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/0ee0b4e6e8f38209605c4c01c94259304b45fd5d"
         },
         {
-          "sha": "2c7dd73df7e3658527b4ffba03d9d4630976ce71",
-          "date": "2026-11-08T21:40:09Z",
-          "subject": "Sync log: 2026-11-08 check, no upstream change",
-          "url": "https://github.com/backnotprop/pstack/commit/2c7dd73df7e3658527b4ffba03d9d4630976ce71"
+          "sha": "c872a7f5db12af0988112dcf3388a783e5c8033a",
+          "date": "2026-12-05T18:53:29-05:00",
+          "subject": "README: mention Antigravity in the header and Install section",
+          "url": "https://github.com/backnotprop/pstack/commit/c872a7f5db12af0988112dcf3388a783e5c8033a"
         },
         {
-          "sha": "a6342ded43a2437e3c664b46c2cff103787773fd",
-          "date": "2026-11-07T17:56:42Z",
-          "subject": "Sync log: 2026-11-07 check, no upstream change",
-          "url": "https://github.com/backnotprop/pstack/commit/a6342ded43a2437e3c664b46c2cff103787773fd"
+          "sha": "7679b1638b132d03d1584b4a878891fd884f014f",
+          "date": "2026-12-05T18:51:33-05:00",
+          "subject": "Sync log: 2026-12-05, merged #29",
+          "url": "https://github.com/backnotprop/pstack/commit/7679b1638b132d03d1584b4a878891fd884f014f"
         },
         {
-          "sha": "f104aa8f821a3f7397318b0dc8ad2f7e4a1f8bc7",
-          "date": "2026-11-06T17:03:13Z",
-          "subject": "Sync log: 2026-11-06 check, no upstream change",
-          "url": "https://github.com/backnotprop/pstack/commit/f104aa8f821a3f7397318b0dc8ad2f7e4a1f8bc7"
+          "sha": "2ed2a5ecf6d4a0a15e47cea63cdd255433f3bea4",
+          "date": "2026-12-05T18:51:33-05:00",
+          "subject": "Merge PR #29: add Antigravity harness support",
+          "url": "https://github.com/backnotprop/pstack/commit/2ed2a5ecf6d4a0a15e47cea63cdd255433f3bea4"
         },
         {
-          "sha": "e388616361ac78eeb2da66c148d882534aca4cb9",
-          "date": "2026-11-05T17:17:01Z",
-          "subject": "statechart: drop the trailing CR at chunk ends (#17)",
-          "url": "https://github.com/backnotprop/pstack/commit/e388616361ac78eeb2da66c148d882534aca4cb9"
+          "sha": "9d08e1a47c8070599b7e7d52e2c40ddd60834f96",
+          "date": "2026-12-05T16:02:00-05:00",
+          "subject": "feat(harness): add Antigravity support",
+          "url": "https://github.com/backnotprop/pstack/commit/9d08e1a47c8070599b7e7d52e2c40ddd60834f96"
         },
         {
-          "sha": "4ae1636abe217c7215774bf6b2265916a5c5f648",
-          "date": "2026-11-04T22:50:58Z",
-          "subject": "Sync log: second 2026-11-04 check, no upstream change",
-          "url": "https://github.com/backnotprop/pstack/commit/4ae1636abe217c7215774bf6b2265916a5c5f648"
+          "sha": "078ec1c5ded3cb9cf14923e2353443af352ba733",
+          "date": "2026-12-05T00:44:14-05:00",
+          "subject": "Sync log: 2026-12-05, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/078ec1c5ded3cb9cf14923e2353443af352ba733"
         },
         {
-          "sha": "06572d29471840030140f9155a3b57fd6da9fd4c",
-          "date": "2026-11-04T16:16:28Z",
-          "subject": "statechart: run on Windows (#17)",
-          "url": "https://github.com/backnotprop/pstack/commit/06572d29471840030140f9155a3b57fd6da9fd4c"
+          "sha": "dc94ac8e82547383d997359742240076e43cf474",
+          "date": "2026-12-04T11:35:20-05:00",
+          "subject": "Sync log: 2026-12-04, stale check",
+          "url": "https://github.com/backnotprop/pstack/commit/dc94ac8e82547383d997359742240076e43cf474"
         },
         {
-          "sha": "4a3f660da0dea9cc36036778cc9335d7d10289f0",
-          "date": "2026-11-04T16:05:49Z",
-          "subject": "Sync log: 2026-11-04 check, no upstream change, issue #17 noted",
-          "url": "https://github.com/backnotprop/pstack/commit/4a3f660da0dea9cc36036778cc9335d7d10289f0"
+          "sha": "c3fd8951cf011a176f0885005688110bc66e4f8d",
+          "date": "2026-12-03T23:45:15-05:00",
+          "subject": "Sync log: 2026-12-04, merged #28",
+          "url": "https://github.com/backnotprop/pstack/commit/c3fd8951cf011a176f0885005688110bc66e4f8d"
         },
         {
-          "sha": "ecec42adbe4f240e4ae19d296768445f0dfbd38e",
-          "date": "2026-11-03T15:36:50Z",
-          "subject": "Sync log: 2026-11-03 check, no upstream change",
-          "url": "https://github.com/backnotprop/pstack/commit/ecec42adbe4f240e4ae19d296768445f0dfbd38e"
+          "sha": "0c6ac4a240c39ec908bcf551b329879a6ea04597",
+          "date": "2026-12-03T23:45:06-05:00",
+          "subject": "Merge PR #28: use UTF-8 in the Codex policy sync script",
+          "url": "https://github.com/backnotprop/pstack/commit/0c6ac4a240c39ec908bcf551b329879a6ea04597"
         },
         {
-          "sha": "6c75f4e67546c2ddbf9634734c1e3ebbea34861a",
-          "date": "2026-11-02T15:17:23Z",
-          "subject": "Add a sync log and record each check in it",
-          "url": "https://github.com/backnotprop/pstack/commit/6c75f4e67546c2ddbf9634734c1e3ebbea34861a"
+          "sha": "a73d8994e9b1a0adfae2c784c69be60c00f246e5",
+          "date": "2026-12-04T12:07:54+08:00",
+          "subject": "Use UTF-8 in the Codex policy sync script",
+          "url": "https://github.com/backnotprop/pstack/commit/a73d8994e9b1a0adfae2c784c69be60c00f246e5"
         },
         {
-          "sha": "25abb38559ddbabec563646224d09eff9a250eca",
-          "date": "2026-10-28T23:22:02Z",
-          "subject": "Revise README for clarity and additional resources",
-          "url": "https://github.com/backnotprop/pstack/commit/25abb38559ddbabec563646224d09eff9a250eca"
+          "sha": "fbf5874da832979ab947939d0c5a5580353480f7",
+          "date": "2026-12-03T22:09:53-05:00",
+          "subject": "Sync log: 2026-12-03, synced 0.15.51",
+          "url": "https://github.com/backnotprop/pstack/commit/fbf5874da832979ab947939d0c5a5580353480f7"
         },
         {
-          "sha": "23707a30f9cd2f12edef61f2506e2222e30b35aa",
-          "date": "2026-10-28T20:54:08Z",
-          "subject": "Update README to reflect new sponsorship details",
-          "url": "https://github.com/backnotprop/pstack/commit/23707a30f9cd2f12edef61f2506e2222e30b35aa"
+          "sha": "9b5eeef585f29b34481320f858a28d4496cb623c",
+          "date": "2026-12-03T22:09:53-05:00",
+          "subject": "Sync upstream cursor/plugins/pstack @ aa9d1df (0.15.51)",
+          "url": "https://github.com/backnotprop/pstack/commit/9b5eeef585f29b34481320f858a28d4496cb623c"
         },
         {
-          "sha": "23ef87404aab32b4364c698141e7f9916671ad91",
-          "date": "2026-10-28T19:16:46Z",
-          "subject": "Sync upstream cursor/plugins/pstack @ 0f77cd5 (0.15.36)",
-          "url": "https://github.com/backnotprop/pstack/commit/23ef87404aab32b4364c698141e7f9916671ad91"
+          "sha": "68ba1e138bb080c90dfc3b6dd2805e80ea559bdf",
+          "date": "2026-12-03T22:09:04-05:00",
+          "subject": "upstream: cursor/plugins/pstack @ aa9d1df",
+          "url": "https://github.com/backnotprop/pstack/commit/68ba1e138bb080c90dfc3b6dd2805e80ea559bdf"
         },
         {
-          "sha": "396c27e825b7aa656854e5a62e89f73ae9c0a17e",
-          "date": "2026-10-28T19:15:29Z",
-          "subject": "upstream: cursor/plugins/pstack @ 0f77cd5",
-          "url": "https://github.com/backnotprop/pstack/commit/396c27e825b7aa656854e5a62e89f73ae9c0a17e"
+          "sha": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
+          "date": "2026-12-03T00:01:18-05:00",
+          "subject": "Sync log: 2026-12-03 check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c"
         },
         {
-          "sha": "37d989cabf310ea2d7631f1d006117ca4cc8a799",
-          "date": "2026-10-27T13:09:44Z",
-          "subject": "Sync upstream cursor/plugins/pstack @ 519d36a (0.15.34)",
-          "url": "https://github.com/backnotprop/pstack/commit/37d989cabf310ea2d7631f1d006117ca4cc8a799"
+          "sha": "940b566aa2e4443507342e225640a2c7bc4f0377",
+          "date": "2026-12-02T12:09:28-05:00",
+          "subject": "Sync log: 2026-12-02 second check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/940b566aa2e4443507342e225640a2c7bc4f0377"
         },
         {
-          "sha": "0410d4b5ed5fc050e05357163d30a6bdf998faad",
-          "date": "2026-10-27T13:09:44Z",
-          "subject": "upstream: cursor/plugins/pstack @ 519d36a",
-          "url": "https://github.com/backnotprop/pstack/commit/0410d4b5ed5fc050e05357163d30a6bdf998faad"
+          "sha": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+          "date": "2026-12-02T00:02:11-05:00",
+          "subject": "Sync log: 2026-12-02 check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/4b327b30c6506be11d75cecd7a8dcad12f6e7185"
         },
         {
-          "sha": "f51fdeba3d803ef90e4eaa4a95ffb4e76008ab37",
-          "date": "2026-10-26T11:46:57Z",
-          "subject": "Update README to include sponsorship information",
-          "url": "https://github.com/backnotprop/pstack/commit/f51fdeba3d803ef90e4eaa4a95ffb4e76008ab37"
+          "sha": "9e1b31e7a05b8ce1fa67f581bdcee5868e671643",
+          "date": "2026-12-01T20:05:26-05:00",
+          "subject": "Sync log: 2026-12-01 third check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/9e1b31e7a05b8ce1fa67f581bdcee5868e671643"
         },
         {
-          "sha": "fad8d01588a1b1ae803f87c8a1e0de79e28cffec",
-          "date": "2026-10-25T22:22:35Z",
-          "subject": "Remove the added description line from the README top",
-          "url": "https://github.com/backnotprop/pstack/commit/fad8d01588a1b1ae803f87c8a1e0de79e28cffec"
+          "sha": "bbaa5b7bda485899fea590e6828071d210e36e72",
+          "date": "2026-12-01T10:05:12-05:00",
+          "subject": "Sync log: 2026-12-01 second check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/bbaa5b7bda485899fea590e6828071d210e36e72"
         },
         {
-          "sha": "02b59d7f73a693d40ad2090d00789f3e3a772151",
-          "date": "2026-10-25T19:07:35Z",
-          "subject": "no-comments: keep unverifiable outside-rule comments for review and stop aborting on a rejected rerun (#14)",
-          "url": "https://github.com/backnotprop/pstack/commit/02b59d7f73a693d40ad2090d00789f3e3a772151"
+          "sha": "a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd",
+          "date": "2026-12-01T00:28:08-05:00",
+          "subject": "Sync log: 2026-12-01 check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd"
         },
         {
-          "sha": "f4d08bee3b2787811782b7b35dcfe9e7379cb4f2",
-          "date": "2026-10-25T19:06:57Z",
-          "subject": "Merge PR #15: support explicit orchestrate frontier base",
-          "url": "https://github.com/backnotprop/pstack/commit/f4d08bee3b2787811782b7b35dcfe9e7379cb4f2"
+          "sha": "29cb34f1c58718080449719d3d2a120f5248b6aa",
+          "date": "2026-11-30T15:36:26-05:00",
+          "subject": "Sync log: 2026-11-30, synced 0.15.50",
+          "url": "https://github.com/backnotprop/pstack/commit/29cb34f1c58718080449719d3d2a120f5248b6aa"
         },
         {
-          "sha": "d31d44e3b55a1ac36a7394380e1895746080217a",
-          "date": "2026-10-25T19:05:16Z",
-          "subject": "Make the README title real text and add a plain description line",
-          "url": "https://github.com/backnotprop/pstack/commit/d31d44e3b55a1ac36a7394380e1895746080217a"
+          "sha": "e5c94ba1ee98953e2377f31a89dda0f583b826b2",
+          "date": "2026-11-30T15:36:17-05:00",
+          "subject": "upstream: cursor/plugins/pstack @ eb55343",
+          "url": "https://github.com/backnotprop/pstack/commit/e5c94ba1ee98953e2377f31a89dda0f583b826b2"
         },
         {
-          "sha": "aac6b9b28e837d7ba72999719369334ae22aa600",
-          "date": "2026-10-25T18:57:50Z",
-          "subject": "Add SVG header and sponsor cards to the mirror README",
-          "url": "https://github.com/backnotprop/pstack/commit/aac6b9b28e837d7ba72999719369334ae22aa600"
+          "sha": "a42c53ddc72aad44c5703dd61f7488027cb1e477",
+          "date": "2026-11-30T15:36:17-05:00",
+          "subject": "Sync upstream cursor/plugins/pstack @ eb55343 (0.15.50)",
+          "url": "https://github.com/backnotprop/pstack/commit/a42c53ddc72aad44c5703dd61f7488027cb1e477"
         },
         {
-          "sha": "636f722fbd70c13fed18bc413b39bfef21cabf37",
-          "date": "2026-10-25T18:23:05Z",
-          "subject": "Update README with sponsorship and Bro Skill info",
-          "url": "https://github.com/backnotprop/pstack/commit/636f722fbd70c13fed18bc413b39bfef21cabf37"
+          "sha": "dffa5ba222ec125e15e62f4157dde929bb778362",
+          "date": "2026-11-30T13:37:15-05:00",
+          "subject": "Sync log: 2026-11-30 check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/dffa5ba222ec125e15e62f4157dde929bb778362"
         },
         {
-          "sha": "18b6c36e6e201b110acc62472de987416ac4e23b",
-          "date": "2026-10-24T01:03:09Z",
-          "subject": "Sync upstream cursor/plugins/pstack @ e73df47 (0.15.32)",
-          "url": "https://github.com/backnotprop/pstack/commit/18b6c36e6e201b110acc62472de987416ac4e23b"
+          "sha": "3d02484fd5f14d624160d7b07cefbffd5e667550",
+          "date": "2026-11-29T13:36:59-05:00",
+          "subject": "Sync log: 2026-11-29, synced 0.15.49",
+          "url": "https://github.com/backnotprop/pstack/commit/3d02484fd5f14d624160d7b07cefbffd5e667550"
         },
         {
-          "sha": "eed14406567133659e349b9830f70e32e2f3e77c",
-          "date": "2026-10-24T01:02:31Z",
-          "subject": "upstream: cursor/plugins/pstack @ e73df47",
-          "url": "https://github.com/backnotprop/pstack/commit/eed14406567133659e349b9830f70e32e2f3e77c"
+          "sha": "d2e37b16bd26107edcdf9299fb2dd649c6920195",
+          "date": "2026-11-29T13:33:37-05:00",
+          "subject": "upstream: cursor/plugins/pstack @ 4d5593e",
+          "url": "https://github.com/backnotprop/pstack/commit/d2e37b16bd26107edcdf9299fb2dd649c6920195"
         },
         {
-          "sha": "da3ef14c15ae4653419c43a10f7803704b35736c",
-          "date": "2026-10-23T19:06:01Z",
-          "subject": "fix(poteto-mode): support explicit orchestrate frontier base",
-          "url": "https://github.com/backnotprop/pstack/commit/da3ef14c15ae4653419c43a10f7803704b35736c"
+          "sha": "dc7813de61d070037c08218f744cf87d7c28ea70",
+          "date": "2026-11-29T13:33:37-05:00",
+          "subject": "Sync upstream cursor/plugins/pstack @ 4d5593e (0.15.49)",
+          "url": "https://github.com/backnotprop/pstack/commit/dc7813de61d070037c08218f744cf87d7c28ea70"
         },
         {
-          "sha": "e44668c2aad92eacf4e84df47984121fefb11b82",
-          "date": "2026-10-20T19:17:24Z",
-          "subject": "Use ~/.claude/rules/pstack-models.md for settings in Claude Code",
-          "url": "https://github.com/backnotprop/pstack/commit/e44668c2aad92eacf4e84df47984121fefb11b82"
+          "sha": "942df8d2113ac7fb8197b0a648956b9e4165943a",
+          "date": "2026-11-28T14:06:52-05:00",
+          "subject": "Sync log: 2026-11-28 check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/942df8d2113ac7fb8197b0a648956b9e4165943a"
         },
         {
-          "sha": "0c3333f09655d7933919795fbf4f9946d62b6f77",
-          "date": "2026-10-19T18:30:41Z",
-          "subject": "Sync upstream cursor/plugins/pstack @ d457567 (0.15.28)",
-          "url": "https://github.com/backnotprop/pstack/commit/0c3333f09655d7933919795fbf4f9946d62b6f77"
+          "sha": "10a29379878504c75efb8ccefa8a2c06d2376341",
+          "date": "2026-11-27T15:04:37-05:00",
+          "subject": "Sync log: 2026-11-27, answered #27",
+          "url": "https://github.com/backnotprop/pstack/commit/10a29379878504c75efb8ccefa8a2c06d2376341"
         },
         {
-          "sha": "6ddf66a99554ea5c20f391479cbfbbd1520224a2",
-          "date": "2026-10-19T18:30:01Z",
-          "subject": "upstream: cursor/plugins/pstack @ d457567",
-          "url": "https://github.com/backnotprop/pstack/commit/6ddf66a99554ea5c20f391479cbfbbd1520224a2"
+          "sha": "914dbe873f553f3e4b979b7a3af4ff2f6e63b8ef",
+          "date": "2026-11-27T10:44:38-05:00",
+          "subject": "Sync log: 2026-11-27 check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/914dbe873f553f3e4b979b7a3af4ff2f6e63b8ef"
         },
         {
-          "sha": "6f131f137de64fdaf928278c0fd9ecec520ccbee",
-          "date": "2026-10-15T14:43:29Z",
-          "subject": "Sync upstream cursor/plugins/pstack @ e5136d8 (0.15.25)",
-          "url": "https://github.com/backnotprop/pstack/commit/6f131f137de64fdaf928278c0fd9ecec520ccbee"
+          "sha": "c81f1bf680803f9e3f0cade6adb62593f43fb61f",
+          "date": "2026-11-25T10:53:03-05:00",
+          "subject": "Sync log: 2026-11-25 check, no upstream change",
+          "url": "https://github.com/backnotprop/pstack/commit/c81f1bf680803f9e3f0cade6adb62593f43fb61f"
         }
       ]
     },
@@ -197,192 +197,192 @@
       "repository": "cursor/plugins",
       "label": "Cursor 原始上游",
       "path": "pstack",
-      "checked_at": "2026-11-09T08:59:28+00:00",
-      "head": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
-      "imported": "0f77cd5",
+      "checked_at": "2026-12-06T12:15:29+00:00",
+      "head": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+      "imported": "aa9d1df",
       "api_url": "https://api.github.com/repos/cursor/plugins/commits?sha=main&per_page=30&path=pstack",
       "history_url": "https://github.com/cursor/plugins/commits/main/pstack",
-      "compare_url": "https://github.com/cursor/plugins/compare/0f77cd5...c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
+      "compare_url": "https://github.com/cursor/plugins/compare/aa9d1df...aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
       "commits": [
         {
+          "sha": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+          "date": "2026-12-03T20:00:21-06:00",
+          "subject": "feat(pstack): add /no-prose skill, eval playbook controls, and /reframe recipe (#1422)",
+          "url": "https://github.com/cursor/plugins/commit/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb"
+        },
+        {
+          "sha": "eb55343ae3a4756eb49fee9367d1e870992414b4",
+          "date": "2026-11-30T14:23:52-06:00",
+          "subject": "docs(pstack): tighten statechart skill prose (#1389)",
+          "url": "https://github.com/cursor/plugins/commit/eb55343ae3a4756eb49fee9367d1e870992414b4"
+        },
+        {
+          "sha": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+          "date": "2026-11-28T23:18:32-06:00",
+          "subject": "feat(pstack): add Lean 4 proof compilation to /statechart (#1366)",
+          "url": "https://github.com/cursor/plugins/commit/4d5593ed7f5d978ab643800443aad3d8c131d289"
+        },
+        {
+          "sha": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
+          "date": "2026-11-23T18:41:29-06:00",
+          "subject": "feat(pstack): have /reframe list the problems a vague description could be (#1326)",
+          "url": "https://github.com/cursor/plugins/commit/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc"
+        },
+        {
+          "sha": "2dd5c0ccc5b207dc23a69759871a35954082cbf7",
+          "date": "2026-11-23T16:32:44-06:00",
+          "subject": "feat(pstack): add /reframe to learn the expert words for what you're building (#1324)",
+          "url": "https://github.com/cursor/plugins/commit/2dd5c0ccc5b207dc23a69759871a35954082cbf7"
+        },
+        {
+          "sha": "0b46ec399d55f2829e88822998f53b84944837d3",
+          "date": "2026-11-19T16:12:08-06:00",
+          "subject": "fix(pstack): run /statechart on native Windows and read TLC's \\r\\n line ends (#1292)",
+          "url": "https://github.com/cursor/plugins/commit/0b46ec399d55f2829e88822998f53b84944837d3"
+        },
+        {
+          "sha": "dd24b6707267cd89c6621c4efc6fa91a1d0666ec",
+          "date": "2026-11-19T15:53:07-06:00",
+          "subject": "chore(pstack): run the Gemini panel seat at gemini-4-neon-xhigh (#1284)",
+          "url": "https://github.com/cursor/plugins/commit/dd24b6707267cd89c6621c4efc6fa91a1d0666ec"
+        },
+        {
+          "sha": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
+          "date": "2026-11-19T00:26:56-06:00",
+          "subject": "chore(pstack): route the Gemini seat to Gemini 4 Neon (#1283)",
+          "url": "https://github.com/cursor/plugins/commit/e58dd043600587dbaf58ba315e7f2b38373eeb43"
+        },
+        {
+          "sha": "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7",
+          "date": "2026-11-16T13:47:38-08:00",
+          "subject": "feat(pstack): shorter skill texts, worker.md, and Opus-first routing capped at xhigh (#1249)",
+          "url": "https://github.com/cursor/plugins/commit/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7"
+        },
+        {
+          "sha": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
+          "date": "2026-11-14T19:36:17-08:00",
+          "subject": "feat(pstack): new default models, one-file why and how, statechart fixes, sharpen and reflect text (#1236)",
+          "url": "https://github.com/cursor/plugins/commit/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7"
+        },
+        {
           "sha": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
-          "date": "2026-10-27T23:12:40Z",
+          "date": "2026-10-27T16:12:40-07:00",
           "subject": "feat(pstack): make Orchestrate agentic and delete the orch scripts (#1043)",
           "url": "https://github.com/cursor/plugins/commit/c742dd61706fbacc1b95f1a20b7b988cf096ce6c"
         },
         {
           "sha": "ab1f702ce8e8b6557edb56b09f52cde8bfb83f17",
-          "date": "2026-10-27T18:49:18Z",
+          "date": "2026-10-27T11:49:18-07:00",
           "subject": "feat(pstack): port recent skill updates (#986)",
           "url": "https://github.com/cursor/plugins/commit/ab1f702ce8e8b6557edb56b09f52cde8bfb83f17"
         },
         {
           "sha": "519d36aa98955bf680db01bcde5fdfba686dc901",
-          "date": "2026-10-27T05:52:45Z",
+          "date": "2026-10-26T22:52:45-07:00",
           "subject": "test(pstack): wait for the reap in the statechart SIGKILL view test (#981)",
           "url": "https://github.com/cursor/plugins/commit/519d36aa98955bf680db01bcde5fdfba686dc901"
         },
         {
           "sha": "164ced10fa576ddf91e1f03b4fa9d1183c8272fe",
-          "date": "2026-10-27T04:33:31Z",
+          "date": "2026-10-26T21:33:31-07:00",
           "subject": "chore(pstack): bump to 0.15.34 (#983)",
           "url": "https://github.com/cursor/plugins/commit/164ced10fa576ddf91e1f03b4fa9d1183c8272fe"
         },
         {
           "sha": "740d2c0786246cafac41906198f656b135194d3b",
-          "date": "2026-10-27T04:30:22Z",
+          "date": "2026-10-26T21:30:22-07:00",
           "subject": "fix(pstack): keep qualified action names in property traces (#982)",
           "url": "https://github.com/cursor/plugins/commit/740d2c0786246cafac41906198f656b135194d3b"
         },
         {
           "sha": "7c7bde7033df2a83a23294571ef12c51cf560217",
-          "date": "2026-10-27T04:08:38Z",
+          "date": "2026-10-26T21:08:38-07:00",
           "subject": "chore(pstack): bump to 0.15.33 (#978)",
           "url": "https://github.com/cursor/plugins/commit/7c7bde7033df2a83a23294571ef12c51cf560217"
         },
         {
           "sha": "34b1b7c96f09f81a21a6c78f65b7833f7dcb5b24",
-          "date": "2026-10-27T04:08:29Z",
+          "date": "2026-10-26T21:08:29-07:00",
           "subject": "feat(pstack): port the statechart compiler (#977)",
           "url": "https://github.com/cursor/plugins/commit/34b1b7c96f09f81a21a6c78f65b7833f7dcb5b24"
         },
         {
           "sha": "e73df471cd4bd918367e99f3dd9c51bd53ddf5f0",
-          "date": "2026-10-23T22:56:09Z",
+          "date": "2026-10-23T15:56:09-07:00",
           "subject": "fix(pstack): renumber swarm's Phase A and fix its dangling table reference (#807)",
           "url": "https://github.com/cursor/plugins/commit/e73df471cd4bd918367e99f3dd9c51bd53ddf5f0"
         },
         {
           "sha": "a0b0ad99fc11efee2b18b50c33dc94abad4fd51e",
-          "date": "2026-10-23T22:55:46Z",
+          "date": "2026-10-23T15:55:46-07:00",
           "subject": "docs(pstack): note Claude Code auto-update is off for third-party marketplaces (#806)",
           "url": "https://github.com/cursor/plugins/commit/a0b0ad99fc11efee2b18b50c33dc94abad4fd51e"
         },
         {
           "sha": "f83fbe695ee14badf3ac128d3718f9fb71a3a3f9",
-          "date": "2026-10-23T22:55:23Z",
+          "date": "2026-10-23T15:55:23-07:00",
           "subject": "fix(pstack): read transcript mtimes with GNU stat and date in worktree-audit (#805)",
           "url": "https://github.com/cursor/plugins/commit/f83fbe695ee14badf3ac128d3718f9fb71a3a3f9"
         },
         {
           "sha": "3c596e701b5ca3d213e072464eec36baf0dee3e7",
-          "date": "2026-10-23T22:55:01Z",
+          "date": "2026-10-23T15:55:01-07:00",
           "subject": "fix(orch): prefer active PR over branch history (#804)",
           "url": "https://github.com/cursor/plugins/commit/3c596e701b5ca3d213e072464eec36baf0dee3e7"
         },
         {
           "sha": "86c2448db179ad2f9193aecea549e664c5905895",
-          "date": "2026-10-23T22:54:39Z",
+          "date": "2026-10-23T15:54:39-07:00",
           "subject": "fix(pstack): recognize matching inline code delimiters (#803)",
           "url": "https://github.com/cursor/plugins/commit/86c2448db179ad2f9193aecea549e664c5905895"
         },
         {
           "sha": "fe096ef31c94c30997207ffb6e30c51f15a34f16",
-          "date": "2026-10-23T22:54:14Z",
+          "date": "2026-10-23T15:54:14-07:00",
           "subject": "fix(watch-pr): cap polling sleeps at the deadline (#802)",
           "url": "https://github.com/cursor/plugins/commit/fe096ef31c94c30997207ffb6e30c51f15a34f16"
         },
         {
           "sha": "96dec8ee58deb7b388fa080fbceaba4460a7c9dd",
-          "date": "2026-10-23T22:53:28Z",
+          "date": "2026-10-23T15:53:28-07:00",
           "subject": "fix(watch-pr): distinguish fork heads during stack discovery (#801)",
           "url": "https://github.com/cursor/plugins/commit/96dec8ee58deb7b388fa080fbceaba4460a7c9dd"
         },
         {
           "sha": "7054003c3723e82d099fb7620e3bc8d7d63eebc6",
-          "date": "2026-10-23T22:40:13Z",
+          "date": "2026-10-23T15:40:13-07:00",
           "subject": "fix(pstack): route reflect edits out of the plugin cache (#800)",
           "url": "https://github.com/cursor/plugins/commit/7054003c3723e82d099fb7620e3bc8d7d63eebc6"
         },
         {
           "sha": "b1a129891c49f6b84d0613477f5d021a0782b5e0",
-          "date": "2026-10-23T22:09:47Z",
+          "date": "2026-10-23T15:09:47-07:00",
           "subject": "chore(pstack): bump to 0.15.32 (#798)",
           "url": "https://github.com/cursor/plugins/commit/b1a129891c49f6b84d0613477f5d021a0782b5e0"
         },
         {
           "sha": "3c0fdb4e76293ebcdaed16f0d096c788bd3b49b2",
-          "date": "2026-10-23T22:09:39Z",
+          "date": "2026-10-23T15:09:39-07:00",
           "subject": "feat(pstack): add the ketchup-video skill (#797)",
           "url": "https://github.com/cursor/plugins/commit/3c0fdb4e76293ebcdaed16f0d096c788bd3b49b2"
         },
         {
           "sha": "00d5decc6f05669044fd092dec73da9ef6f7eec0",
-          "date": "2026-10-23T19:58:12Z",
+          "date": "2026-10-23T12:58:12-07:00",
           "subject": "feat(pstack): tell generated verify skills to read each model-check result with /statechart (#794)",
           "url": "https://github.com/cursor/plugins/commit/00d5decc6f05669044fd092dec73da9ef6f7eec0"
         },
         {
           "sha": "642289e6b1eb01c25b02ea041dccaf7b5864e131",
-          "date": "2026-10-23T19:37:32Z",
+          "date": "2026-10-23T12:37:32-07:00",
           "subject": "chore(pstack): bump to 0.15.31 (#792)",
           "url": "https://github.com/cursor/plugins/commit/642289e6b1eb01c25b02ea041dccaf7b5864e131"
         },
         {
           "sha": "076f4b2f57844ff9eb4ada914d4763884d40146e",
-          "date": "2026-10-23T19:37:18Z",
+          "date": "2026-10-23T12:37:18-07:00",
           "subject": "feat(pstack): bring the statechart skill up to date, with the Pele renderer (#791)",
           "url": "https://github.com/cursor/plugins/commit/076f4b2f57844ff9eb4ada914d4763884d40146e"
-        },
-        {
-          "sha": "4ec7ffa173eaa70d3d9467a627baf0954645a353",
-          "date": "2026-10-22T18:27:25Z",
-          "subject": "refactor(pstack): delete statechart comments that repeat the code, and rename helpers (#779)",
-          "url": "https://github.com/cursor/plugins/commit/4ec7ffa173eaa70d3d9467a627baf0954645a353"
-        },
-        {
-          "sha": "7698375f92a729f8bb89d113c633dce9ff9dc6db",
-          "date": "2026-10-22T16:57:12Z",
-          "subject": "fix(pstack): bring the statechart skill up to date with six fixes (#776)",
-          "url": "https://github.com/cursor/plugins/commit/7698375f92a729f8bb89d113c633dce9ff9dc6db"
-        },
-        {
-          "sha": "eb4db2b55b2b7dec3d9282754cddf0a56bf4ff10",
-          "date": "2026-10-22T06:08:55Z",
-          "subject": "feat(pstack): add the statechart skill to draw TLA+ models as charts (#741)",
-          "url": "https://github.com/cursor/plugins/commit/eb4db2b55b2b7dec3d9282754cddf0a56bf4ff10"
-        },
-        {
-          "sha": "88d47514b82e7c44f00f2b2a72ff6dd12158038c",
-          "date": "2026-10-20T02:24:33Z",
-          "subject": "pstack: restore /sharpen to the original prompt, return only the rewrite (#729)",
-          "url": "https://github.com/cursor/plugins/commit/88d47514b82e7c44f00f2b2a72ff6dd12158038c"
-        },
-        {
-          "sha": "d457567332aa6989e753ea289f30ea2bfbc80bc0",
-          "date": "2026-10-19T05:35:26Z",
-          "subject": "chore(pstack): bump to 0.15.28, sync guide with create-formal-verification-skill (#724)",
-          "url": "https://github.com/cursor/plugins/commit/d457567332aa6989e753ea289f30ea2bfbc80bc0"
-        },
-        {
-          "sha": "7b353f78f6ec193bdbe48ed8059444eb09b6878e",
-          "date": "2026-10-19T05:06:39Z",
-          "subject": "pstack: add maintain-formal-verification-skill (#716)",
-          "url": "https://github.com/cursor/plugins/commit/7b353f78f6ec193bdbe48ed8059444eb09b6878e"
-        },
-        {
-          "sha": "6b78e9f4e46c75d1697d837e51f07c2692e60b24",
-          "date": "2026-10-19T01:51:15Z",
-          "subject": "fix(pstack): add TLA+ default and no-verifier fallback to create-formal-verification-skill (#721)",
-          "url": "https://github.com/cursor/plugins/commit/6b78e9f4e46c75d1697d837e51f07c2692e60b24"
-        },
-        {
-          "sha": "f9be7aa00c2b2bf4b13562143a6918445e06b99d",
-          "date": "2026-10-18T21:58:59Z",
-          "subject": "pstack: offer formal verification in setup, sync help and guide (#715)",
-          "url": "https://github.com/cursor/plugins/commit/f9be7aa00c2b2bf4b13562143a6918445e06b99d"
-        },
-        {
-          "sha": "0148b78c56c72a1b8412055913c79f767095b217",
-          "date": "2026-10-18T20:18:12Z",
-          "subject": "chore(pstack): bump to 0.15.27 (#713)",
-          "url": "https://github.com/cursor/plugins/commit/0148b78c56c72a1b8412055913c79f767095b217"
-        },
-        {
-          "sha": "75fabace38ce507ee044546eaca64167c8c1e21b",
-          "date": "2026-10-18T19:45:41Z",
-          "subject": "pstack: drop the rewritten-prompt ban from sharpen (#712)",
-          "url": "https://github.com/cursor/plugins/commit/75fabace38ce507ee044546eaca64167c8c1e21b"
         }
       ]
     }
